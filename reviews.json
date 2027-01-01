@@ -288,6 +288,12 @@
   "reason": "Spelling or spacing of the same name"
  },
  {
+  "key": "13040",
+  "by": "2024-02-29",
+  "decision": "confirmed",
+  "reason": "Town minutes of Oct. 3, 2023 list both people present, one as clerk and one as newly appointed clerk/treasurer, and record the new one being sworn in. Checked Jan. 1, 2027"
+ },
+ {
   "key": "14048",
   "by": "2024-02-29",
   "decision": "same_person",
@@ -460,6 +466,12 @@
   "by": "2026-12-09",
   "decision": "same_person",
   "reason": "July 13, 2026 minutes list the clerk under the earlier name; Aug. 17 minutes, signed under the later name, record the board congratulating the clerk on her recent nuptials. Checked Jan. 1, 2027"
+ },
+ {
+  "key": "49106",
+  "by": "2026-12-09",
+  "decision": "same_person",
+  "reason": "Labor committee minutes of Aug. 25, 2025 name the clerk-treasurer under the later surname in a wage motion and are signed under the earlier one; board minutes switch between May and June 2025 with no appointment recorded. Checked Jan. 1, 2027"
  },
  {
   "key": "50161",
