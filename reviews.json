@@ -168,6 +168,12 @@
   "reason": "Short and long form of the same first name, same last name"
  },
  {
+  "key": "68146",
+  "by": "2022-04-01",
+  "decision": "same_person",
+  "reason": "Village agendas of Sept. 16 and Dec. 14, 2020 are signed by the village clerk with the same first name and middle initial, under the earlier surname and then the later one; no clerk appointment is on the agendas between. The directory kept the earlier surname until early 2022. Checked Jan. 1, 2027"
+ },
+ {
   "key": "50026",
   "by": "2022-07-12",
   "decision": "same_person",
@@ -280,6 +286,12 @@
   "by": "2024-02-29",
   "decision": "same_person",
   "reason": "Short and long form of the same first name, same last name"
+ },
+ {
+  "key": "06226",
+  "by": "2024-02-29",
+  "decision": "same_person",
+  "reason": "The directory record under the later surname was last edited Nov. 20, 2023, while city minutes of Dec. 12, 2023 are still signed by the clerk/treasurer under the earlier one; minutes from Jan. 9, 2024 use the later surname, with no appointment or resignation recorded. Both names were in use for the sitting clerk at once. Checked Jan. 1, 2027"
  },
  {
   "key": "07022",
