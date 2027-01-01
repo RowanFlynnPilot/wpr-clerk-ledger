@@ -2,7 +2,7 @@
 
 Name differences the rule does not treat as a confirmed clerk change: only the first name or only the last name differs. They are excluded from every count until someone checks them. Written by diff_snapshots.py.
 
-33 events.
+31 events.
 
 | HINDI | Municipality | County | After | By | Earlier name | Later name |
 |---|---|---|---|---|---|---|
@@ -11,10 +11,8 @@ Name differences the rule does not treat as a confirmed clerk change: only the f
 | 03036 | Town of Prairie Lake | Barron | 2020-07-10 | 2020-10-26 | MEGAN REICHERT | MEGAN GILES |
 | 13157 | Village of Mount Horeb | Dane | 2020-10-26 | 2021-07-01 | ALYSSA GROSS | ALYSSA GAFFNEY |
 | 41131 | Village of Greendale | Milwaukee | 2020-10-26 | 2021-07-01 | MELANIE PIETRUSZKA | MELANIE VAN KAUWENBERG |
-| 55106 | Village of Bruce | Rusk | 2020-10-26 | 2021-07-01 | JESSICA HEGEHOLZ | JESSICA HAYES |
 | 12181 | Village of Soldiers Grove | Crawford | 2021-07-01 | 2022-01-13 | KAITLYNN GANDER | KAITLYNN OTT |
 | 22048 | Town of Patch Grove | Grant | 2021-07-01 | 2022-01-13 | KELSEY YAGER | KELSEY STEFFENSMEIER |
-| 51272 | City of Phillips | Price | 2021-07-01 | 2022-01-13 | SHELBY PROCHNOW | SHELBY KOSMER |
 | 27151 | Village of Melrose | Jackson | 2022-01-13 | 2022-04-01 | CASIE RENNING | CASIE COTTONE |
 | 68146 | Village of Lac La Belle | Waukesha | 2022-01-13 | 2022-04-01 | LORI BOYER | LORI SCHIEK |
 | 45012 | Town of Dale | Outagamie | 2022-04-01 | 2022-07-12 | JENNY DEZEEUW | JENNY HUNT |
@@ -42,7 +40,7 @@ Name differences the rule does not treat as a confirmed clerk change: only the f
 
 ## Decided
 
-73 events settled in reviews.json. "confirmed" counts as a clerk change; "same_person" does not.
+75 events settled in reviews.json. "confirmed" counts as a clerk change; "same_person" does not.
 
 | HINDI | Municipality | County | After | By | Earlier name | Later name | Decision | Basis |
 |---|---|---|---|---|---|---|---|---|
@@ -60,10 +58,12 @@ Name differences the rule does not treat as a confirmed clerk change: only the f
 | 28026 | Town of Sullivan | Jefferson | 2020-10-26 | 2021-07-01 | DAWN LYNN | DAWN BAUER | same_person | Town's 2024 information sheet uses both names for the clerk; a 2025 notice is signed with the earlier last name as a middle initial. Checked Jan. 1, 2027 |
 | 52121 | Village of Elmwood Park | Racine | 2020-10-26 | 2021-07-01 | CHRISTOPHER E JENKINS | CHRISTOPHE E JENKINS | same_person | Spelling or spacing of the same name |
 | 55032 | Town of South Fork | Rusk | 2020-10-26 | 2021-07-01 | MIKE ECKES | APRIL ECKES | confirmed | Two different first names with the same last name: a different person |
+| 55106 | Village of Bruce | Rusk | 2020-10-26 | 2021-07-01 | JESSICA HEGEHOLZ | JESSICA HAYES | same_person | Continuity only, accepted by Rowan: the May 3, 2021 minutes name the clerk/treasurer under the earlier surname and the June 7 minutes under the later one, with no appointment or resignation recorded. No document links the names. Decided Jan. 1, 2027 |
 | 70004 | Town of Bloomfield | Waushara | 2020-10-26 | 2021-07-01 | JEAN MARIE SMITH | AMY L SMITH | confirmed | Two different first names with the same last name: a different person |
 | 07191 | Village of Webster | Burnett | 2021-07-01 | 2022-01-13 | DEB DORIOTT-KUHNLY | DEBRA DORIOTT-KUHNLY | same_person | Short and long form of the same first name, same last name |
 | 13014 | Town of Burke | Dane | 2021-07-01 | 2022-01-13 | PJ MONSON | PJ LENTZ | same_person | Town minutes of Oct. 27, 2021 use both surnames for the administrator/clerk in one document. Checked Jan. 1, 2027 |
 | 39161 | Village of Neshkoro | Marquette | 2021-07-01 | 2022-01-13 | BRITIANY SODA | BRITTANY SODA | same_person | Spelling or spacing of the same name |
+| 51272 | City of Phillips | Price | 2021-07-01 | 2022-01-13 | SHELBY PROCHNOW | SHELBY KOSMER | same_person | Continuity only, accepted by Rowan: the Nov. 9, 2021 minutes name the clerk/treasurer under the earlier surname and the Dec. 14 minutes under the later one, with no appointment or resignation recorded. No document links the names. Decided Jan. 1, 2027 |
 | 55006 | Town of Big Falls | Rusk | 2021-07-01 | 2022-01-13 | JAMES JENNERMAN | JIM JENNERMAN | same_person | Short and long form of the same first name, same last name |
 | 64012 | Town of Land O- Lakes | Vilas | 2021-07-01 | 2022-01-13 | LYNN BYBEE | LYNN JOLIN | same_person | An archived copy of the town site's author page, filed under the earlier surname, displays the later name as clerk/treasurer. Checked Jan. 1, 2027 |
 | 50020 | Town of Hull | Portage | 2022-01-13 | 2022-04-01 | JUDITH ANN HOLLEY | JUDITH ANN RACHICK | same_person | Same first name and same middle name or initial; last name differs. Not checked outside the directory |

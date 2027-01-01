@@ -84,6 +84,12 @@
   "reason": "Two different first names with the same last name: a different person"
  },
  {
+  "key": "55106",
+  "by": "2021-07-01",
+  "decision": "same_person",
+  "reason": "Continuity only, accepted by Rowan: the May 3, 2021 minutes name the clerk/treasurer under the earlier surname and the June 7 minutes under the later one, with no appointment or resignation recorded. No document links the names. Decided Jan. 1, 2027"
+ },
+ {
   "key": "70004",
   "by": "2021-07-01",
   "decision": "confirmed",
@@ -106,6 +112,12 @@
   "by": "2022-01-13",
   "decision": "same_person",
   "reason": "Spelling or spacing of the same name"
+ },
+ {
+  "key": "51272",
+  "by": "2022-01-13",
+  "decision": "same_person",
+  "reason": "Continuity only, accepted by Rowan: the Nov. 9, 2021 minutes name the clerk/treasurer under the earlier surname and the Dec. 14 minutes under the later one, with no appointment or resignation recorded. No document links the names. Decided Jan. 1, 2027"
  },
  {
   "key": "55006",
