@@ -222,6 +222,12 @@
   "reason": "A Sept. 2022 state decision letter is addressed to the city clerk under the later name, 'formerly' the earlier one (wording seen in a search result, not opened). Checked Jan. 1, 2027"
  },
  {
+  "key": "54012",
+  "by": "2023-01-25",
+  "decision": "same_person",
+  "reason": "Continuity only, accepted by Rowan: the board hired the clerk/treasurer under the earlier surname in February 2022; minutes name her under it through July 12, 2022 and under the later one from Aug. 16, recording other hires in those months but no clerk hire or resignation. No document links the names. Decided Jan. 1, 2027"
+ },
+ {
   "key": "68010",
   "by": "2023-01-25",
   "decision": "same_person",
@@ -262,6 +268,12 @@
   "by": "2023-10-11",
   "decision": "same_person",
   "reason": "Spelling or spacing of the same name"
+ },
+ {
+  "key": "62028",
+  "by": "2023-10-11",
+  "decision": "same_person",
+  "reason": "Continuity only, accepted by Rowan: town minutes are signed by the clerk/treasurer under the earlier surname through July 13, 2023 and under the later one from Aug. 10, with no appointment or resignation recorded. No document links the names. Decided Jan. 1, 2027"
  },
  {
   "key": "06024",
@@ -310,6 +322,12 @@
   "by": "2024-02-29",
   "decision": "same_person",
   "reason": "Continuity only, accepted by Rowan: council minutes are signed by the clerk under the earlier surname through Sept. 20, 2023, by the deputy in October, and under the later surname from Nov. 20, 2023. No hiring or resignation recorded and no document links the names. Decided Jan. 1, 2027"
+ },
+ {
+  "key": "27038",
+  "by": "2024-02-29",
+  "decision": "same_person",
+  "reason": "Continuity only, accepted by Rowan: town minutes name the clerk under the earlier surname through March 14, 2023 and under the later one from April 11, with the same board and no handover recorded. No document links the names. Decided Jan. 1, 2027"
  },
  {
   "key": "43020",

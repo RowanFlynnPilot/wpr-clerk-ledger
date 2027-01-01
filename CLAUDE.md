@@ -96,8 +96,8 @@ then checked against municipal websites, minutes and local news: 21 same
 person and 4 confirmed, each on a document that ties the two names together
 or shows two people. Source links are not kept in the repo (no web sites);
 the basis is written in words. Bruce, Phillips, Kekoskee, Williamstown,
-Fennimore and Nekoosa were then marked same person on continuity alone
-(consecutive minutes, no handover recorded), at Rowan's call. 22 remain held: no source found, or only a
+Fennimore, Nekoosa, Fulton (Rock), Trempealeau and North Bend were then marked same person on continuity alone
+(consecutive minutes, no handover recorded), at Rowan's call. 19 remain held: no source found, or only a
 search snippet, or minutes that switch names with no statement linking them.
 
 ## Privacy rules (non-negotiable)
@@ -154,7 +154,7 @@ The page posts `{ source: "wpr-clerk-ledger", height }` to its parent.
 ## Not verified
 
 - That the old PDF address keeps working after WEC posts a new file. (The fetch itself does work from GitHub's servers; a manual run on Jan. 1, 2027 downloaded and parsed the file.)
-- The 22 events still in review, and the 7 marked same person on a matching middle name alone (Hatley's is one).
+- The 19 events still in review, and the 7 marked same person on a matching middle name alone (Hatley's is one).
 - Town and Village of Waukesha, 2020: a third clerk served under a month between the two names the directory shows, so that gap holds two changes and the ledger shows one.
 - Whether changes inside a long gap hide a second change in the same municipality.
 - Votebeat and Wisconsin Watch reported 13 new Marathon County clerks since the April 2025 election (as of Feb. 2026). This data shows 8 confirmed changes whose record date is April 28, 2025, plus 2 more dated by Feb. 2026, so 10. The likely gap: two clerks in one gap show as one change, one February 2026 entry (Hatley) has a new last name with the same first and middle name and is treated as the same person, and cross-county municipalities filed under other counties are not in Marathon's list. None of that was confirmed against the county clerk's list.
