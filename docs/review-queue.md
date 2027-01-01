@@ -2,12 +2,11 @@
 
 Name differences the rule does not treat as a confirmed clerk change: only the first name or only the last name differs. They are excluded from every count until someone checks them. Written by diff_snapshots.py.
 
-16 events.
+15 events.
 
 | HINDI | Municipality | County | After | By | Earlier name | Later name |
 |---|---|---|---|---|---|---|
 | 44040 | Town of Woodruff | Oneida | 2020-02-14 | 2020-05-11 | JULIE WROBLEWSKI | JULIE HUOTARI |
-| 36034 | Town of Two Creeks | Manitowoc | 2020-05-11 | 2020-07-10 | JASMINE FITZGERALD | JASMINE SCHWERMA |
 | 13157 | Village of Mount Horeb | Dane | 2020-10-26 | 2021-07-01 | ALYSSA GROSS | ALYSSA GAFFNEY |
 | 12181 | Village of Soldiers Grove | Crawford | 2021-07-01 | 2022-01-13 | KAITLYNN GANDER | KAITLYNN OTT |
 | 22048 | Town of Patch Grove | Grant | 2021-07-01 | 2022-01-13 | KELSEY YAGER | KELSEY STEFFENSMEIER |
@@ -25,12 +24,13 @@ Name differences the rule does not treat as a confirmed clerk change: only the f
 
 ## Decided
 
-90 events settled in reviews.json. "confirmed" counts as a clerk change; "same_person" does not.
+91 events settled in reviews.json. "confirmed" counts as a clerk change; "same_person" does not.
 
 | HINDI | Municipality | County | After | By | Earlier name | Later name | Decision | Basis |
 |---|---|---|---|---|---|---|---|---|
 | 56261 | City of New Richmond | St. Croix | 2020-02-14 | 2020-05-11 | MICHELLE SCANIAN | MICHELLE SCANLAN | same_person | Spelling or spacing of the same name |
 | 68107 | Village of Butler | Waukesha | 2020-02-14 | 2020-05-11 | KAYLA CHADWICK | KAYLA THORPE | same_person | Village board packet of Feb. 2023 carries both surnames for the administrator/clerk. Checked Jan. 1, 2027 |
+| 36034 | Town of Two Creeks | Manitowoc | 2020-05-11 | 2020-07-10 | JASMINE FITZGERALD | JASMINE SCHWERMA | same_person | Accepted by Rowan on a search result only, not an opened document: a 2025 post on the town site was bylined with the same first name and the earlier surname while the town's 2023-2025 minutes are signed under the later one. The post is no longer on the site. Decided Jan. 1, 2027 |
 | 56182 | Village of Star Prairie | St. Croix | 2020-05-11 | 2020-07-10 | AMANDA ENGESETNER | AMANDA ENGESETHER | same_person | Spelling or spacing of the same name |
 | 03010 | Town of Cedar Lake | Barron | 2020-07-10 | 2020-10-26 | MARY HELEN M. DREW | MARYHELEN M. DREW | same_person | Spelling or spacing of the same name |
 | 03036 | Town of Prairie Lake | Barron | 2020-07-10 | 2020-10-26 | MEGAN REICHERT | MEGAN GILES | same_person | The October and November 2020 town board minutes list the clerk among those present under the earlier surname and are signed by the clerk under the later one. Checked Jan. 1, 2027 |
