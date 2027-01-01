@@ -9,7 +9,8 @@ dropping punctuation and a trailing JR/SR/II/III/IV:
   first same, last differs              -> needs_review
   last same, first differs              -> needs_review
   first and last same (middle differs)  -> no event
-needs_review events are excluded from every count. Former clerk names stay
+needs_review events are excluded from every count until reviews.json settles
+them as "confirmed" or "same_person". Former clerk names stay
 in events.json and the review queue; nothing under public/ carries them.
 """
 import json
@@ -71,6 +72,18 @@ def main():
     if not snaps:
         raise SystemExit("No snapshots.")
     events = find_events(snaps)
+
+    # Decisions from a person who went through the queue (reviews.json):
+    # "confirmed" counts as a change, "same_person" is not one. A decision
+    # that matches no held event is an error.
+    held = {(e["key"], e["by"]): e for e in events if e["status"] == "needs_review"}
+    for r in json.loads((ROOT / "reviews.json").read_text(encoding="utf-8")):
+        if r["decision"] not in ("confirmed", "same_person"):
+            raise SystemExit(f"reviews.json: unknown decision {r['decision']!r}")
+        e = held.pop((r["key"], r["by"]), None)
+        if e is None:
+            raise SystemExit(f"reviews.json: no held event for {r['key']} by {r['by']}")
+        e["status"], e["review"] = r["decision"], r["reason"]
     (ROOT / "events.json").write_text(json.dumps(events, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 
     latest = snaps[-1]
@@ -88,10 +101,19 @@ def main():
              f"{len(review)} events.", "",
              "| HINDI | Municipality | County | After | By | Earlier name | Later name |", "|---|---|---|---|---|---|---|"]
     names = {m["key"]: m for s in snaps for m in s["municipalities"]}
-    for e in review:
+    def table_row(e, extra=""):
         m = names[e["key"]]
-        lines.append(f"| {e['key']} | {m['type']} of {place_case(m['municipality'])} | {place_case(m['county'])} "
-                     f"| {e['after']} | {e['by']} | {e['old']} | {e['new']} |")
+        return (f"| {e['key']} | {m['type']} of {place_case(m['municipality'])} | {place_case(m['county'])} "
+                f"| {e['after']} | {e['by']} | {e['old']} | {e['new']} |{extra}")
+
+    lines += [table_row(e) for e in review]
+    decided = [e for e in events if "review" in e]
+    lines += ["", "## Decided", "",
+              f"{len(decided)} events settled in reviews.json. \"confirmed\" counts as a clerk change; "
+              "\"same_person\" does not.", "",
+              "| HINDI | Municipality | County | After | By | Earlier name | Later name | Decision | Basis |",
+              "|---|---|---|---|---|---|---|---|---|"]
+    lines += [table_row(e, f" {e['status']} | {e['review']} |") for e in decided]
     (ROOT / "docs" / "review-queue.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
     # ---- public data: current roster plus dated changes, no former names ----
@@ -140,7 +162,8 @@ def main():
     }
     (PUBLIC / "index.json").write_text(json.dumps(index, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"{len(snaps)} snapshots, {len(events)} events: "
-          f"{len(events) - len(review)} confirmed, {len(review)} needs_review. "
+          f"{sum(e['status'] == 'confirmed' for e in events)} confirmed, {len(review)} needs_review, "
+          f"{sum(e['status'] == 'same_person' for e in events)} same_person. "
           f"On the current roster: {index['confirmed_changes']} confirmed changes in "
           f"{index['municipalities_with_change']} of {index['municipalities']} municipalities.")
 

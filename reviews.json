@@ -1,0 +1,320 @@
+[
+ {
+  "key": "56261",
+  "by": "2020-05-11",
+  "decision": "same_person",
+  "reason": "Spelling or spacing of the same name"
+ },
+ {
+  "key": "56182",
+  "by": "2020-07-10",
+  "decision": "same_person",
+  "reason": "Spelling or spacing of the same name"
+ },
+ {
+  "key": "03010",
+  "by": "2020-10-26",
+  "decision": "same_person",
+  "reason": "Spelling or spacing of the same name"
+ },
+ {
+  "key": "42022",
+  "by": "2020-10-26",
+  "decision": "same_person",
+  "reason": "Spelling or spacing of the same name"
+ },
+ {
+  "key": "04020",
+  "by": "2021-07-01",
+  "decision": "confirmed",
+  "reason": "Two different first names with the same last name: a different person"
+ },
+ {
+  "key": "14004",
+  "by": "2021-07-01",
+  "decision": "confirmed",
+  "reason": "Two different first names with the same last name: a different person"
+ },
+ {
+  "key": "20024",
+  "by": "2021-07-01",
+  "decision": "confirmed",
+  "reason": "Two different first names with the same last name: a different person"
+ },
+ {
+  "key": "22020",
+  "by": "2021-07-01",
+  "decision": "confirmed",
+  "reason": "Two different first names with the same last name: a different person"
+ },
+ {
+  "key": "52121",
+  "by": "2021-07-01",
+  "decision": "same_person",
+  "reason": "Spelling or spacing of the same name"
+ },
+ {
+  "key": "55032",
+  "by": "2021-07-01",
+  "decision": "confirmed",
+  "reason": "Two different first names with the same last name: a different person"
+ },
+ {
+  "key": "70004",
+  "by": "2021-07-01",
+  "decision": "confirmed",
+  "reason": "Two different first names with the same last name: a different person"
+ },
+ {
+  "key": "07191",
+  "by": "2022-01-13",
+  "decision": "same_person",
+  "reason": "Short and long form of the same first name, same last name"
+ },
+ {
+  "key": "39161",
+  "by": "2022-01-13",
+  "decision": "same_person",
+  "reason": "Spelling or spacing of the same name"
+ },
+ {
+  "key": "55006",
+  "by": "2022-01-13",
+  "decision": "same_person",
+  "reason": "Short and long form of the same first name, same last name"
+ },
+ {
+  "key": "50020",
+  "by": "2022-04-01",
+  "decision": "same_person",
+  "reason": "Same first name and same middle name or initial; last name differs. Not checked outside the directory"
+ },
+ {
+  "key": "63042",
+  "by": "2022-04-01",
+  "decision": "same_person",
+  "reason": "Spelling or spacing of the same name"
+ },
+ {
+  "key": "65192",
+  "by": "2022-04-01",
+  "decision": "same_person",
+  "reason": "A surname added to or dropped from the same name"
+ },
+ {
+  "key": "67014",
+  "by": "2022-04-01",
+  "decision": "same_person",
+  "reason": "Short and long form of the same first name, same last name"
+ },
+ {
+  "key": "50026",
+  "by": "2022-07-12",
+  "decision": "same_person",
+  "reason": "Spelling or spacing of the same name"
+ },
+ {
+  "key": "54034",
+  "by": "2022-07-12",
+  "decision": "confirmed",
+  "reason": "Two different first names with the same last name: a different person"
+ },
+ {
+  "key": "54038",
+  "by": "2022-07-12",
+  "decision": "confirmed",
+  "reason": "Two different first names with the same last name: a different person"
+ },
+ {
+  "key": "22020",
+  "by": "2023-01-25",
+  "decision": "same_person",
+  "reason": "Short and long form of the same first name, same last name"
+ },
+ {
+  "key": "32022",
+  "by": "2023-01-25",
+  "decision": "same_person",
+  "reason": "Same first name and same middle name or initial; last name differs. Not checked outside the directory"
+ },
+ {
+  "key": "33006",
+  "by": "2023-01-25",
+  "decision": "same_person",
+  "reason": "Short and long form of the same first name, same last name"
+ },
+ {
+  "key": "36251",
+  "by": "2023-01-25",
+  "decision": "same_person",
+  "reason": "A surname added to or dropped from the same name"
+ },
+ {
+  "key": "68010",
+  "by": "2023-01-25",
+  "decision": "same_person",
+  "reason": "A surname added to or dropped from the same name"
+ },
+ {
+  "key": "02026",
+  "by": "2023-07-18",
+  "decision": "confirmed",
+  "reason": "Two different first names with the same last name: a different person"
+ },
+ {
+  "key": "61028",
+  "by": "2023-07-18",
+  "decision": "confirmed",
+  "reason": "Two different first names with the same last name: a different person"
+ },
+ {
+  "key": "57014",
+  "by": "2023-10-11",
+  "decision": "same_person",
+  "reason": "Spelling or spacing of the same name"
+ },
+ {
+  "key": "06024",
+  "by": "2024-02-29",
+  "decision": "same_person",
+  "reason": "Short and long form of the same first name, same last name"
+ },
+ {
+  "key": "07022",
+  "by": "2024-02-29",
+  "decision": "confirmed",
+  "reason": "Two different first names with the same last name: a different person"
+ },
+ {
+  "key": "09035",
+  "by": "2024-02-29",
+  "decision": "same_person",
+  "reason": "Spelling or spacing of the same name"
+ },
+ {
+  "key": "13034",
+  "by": "2024-02-29",
+  "decision": "same_person",
+  "reason": "Spelling or spacing of the same name"
+ },
+ {
+  "key": "43020",
+  "by": "2024-02-29",
+  "decision": "same_person",
+  "reason": "Spelling or spacing of the same name"
+ },
+ {
+  "key": "68149",
+  "by": "2024-02-29",
+  "decision": "same_person",
+  "reason": "A surname added to or dropped from the same name"
+ },
+ {
+  "key": "49022",
+  "by": "2024-09-05",
+  "decision": "confirmed",
+  "reason": "Two different first names with the same last name: a different person"
+ },
+ {
+  "key": "58006",
+  "by": "2024-09-05",
+  "decision": "confirmed",
+  "reason": "Two different first names with the same last name: a different person"
+ },
+ {
+  "key": "34032",
+  "by": "2024-11-03",
+  "decision": "same_person",
+  "reason": "Same first name and same middle name or initial; last name differs. Not checked outside the directory"
+ },
+ {
+  "key": "49030",
+  "by": "2025-01-07",
+  "decision": "same_person",
+  "reason": "Spelling or spacing of the same name"
+ },
+ {
+  "key": "71004",
+  "by": "2025-01-07",
+  "decision": "confirmed",
+  "reason": "Two different first names with the same last name: a different person"
+ },
+ {
+  "key": "17111",
+  "by": "2025-07-15",
+  "decision": "same_person",
+  "reason": "Same first name and same middle name or initial; last name differs. Not checked outside the directory"
+ },
+ {
+  "key": "20022",
+  "by": "2025-07-15",
+  "decision": "confirmed",
+  "reason": "Two different first names with the same last name: a different person"
+ },
+ {
+  "key": "56040",
+  "by": "2025-07-15",
+  "decision": "confirmed",
+  "reason": "Two different first names with the same last name: a different person"
+ },
+ {
+  "key": "03034",
+  "by": "2026-12-09",
+  "decision": "same_person",
+  "reason": "Spelling or spacing of the same name"
+ },
+ {
+  "key": "03050",
+  "by": "2026-12-09",
+  "decision": "confirmed",
+  "reason": "Two different first names with the same last name: a different person"
+ },
+ {
+  "key": "04030",
+  "by": "2026-12-09",
+  "decision": "same_person",
+  "reason": "Short and long form of the same first name, same last name"
+ },
+ {
+  "key": "25008",
+  "by": "2026-12-09",
+  "decision": "same_person",
+  "reason": "Same first name and same middle name or initial; last name differs. Not checked outside the directory"
+ },
+ {
+  "key": "33131",
+  "by": "2026-12-09",
+  "decision": "same_person",
+  "reason": "Short and long form of the same first name, same last name"
+ },
+ {
+  "key": "37136",
+  "by": "2026-12-09",
+  "decision": "same_person",
+  "reason": "Same first name and same middle name or initial; last name differs. Not checked outside the directory"
+ },
+ {
+  "key": "46006",
+  "by": "2026-12-09",
+  "decision": "same_person",
+  "reason": "Short and long form of the same first name, same last name"
+ },
+ {
+  "key": "50161",
+  "by": "2026-12-09",
+  "decision": "same_person",
+  "reason": "Short and long form of the same first name, same last name"
+ },
+ {
+  "key": "55026",
+  "by": "2026-12-09",
+  "decision": "same_person",
+  "reason": "Spelling or spacing of the same name"
+ },
+ {
+  "key": "56236",
+  "by": "2026-12-09",
+  "decision": "same_person",
+  "reason": "Same first name and same middle name or initial; last name differs. Not checked outside the directory"
+ }
+]

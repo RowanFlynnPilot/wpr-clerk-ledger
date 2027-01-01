@@ -277,7 +277,8 @@
   "by": "2020-05-11",
   "old": "MICHELLE SCANIAN",
   "new": "MICHELLE SCANLAN",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Spelling or spacing of the same name"
  },
  {
   "key": "57191",
@@ -621,7 +622,8 @@
   "by": "2020-07-10",
   "old": "AMANDA ENGESETNER",
   "new": "AMANDA ENGESETHER",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Spelling or spacing of the same name"
  },
  {
   "key": "57040",
@@ -733,7 +735,8 @@
   "by": "2020-10-26",
   "old": "MARY HELEN M. DREW",
   "new": "MARYHELEN M. DREW",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Spelling or spacing of the same name"
  },
  {
   "key": "03036",
@@ -917,7 +920,8 @@
   "by": "2020-10-26",
   "old": "KRISIT BROWN",
   "new": "KRISTY BROWN",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Spelling or spacing of the same name"
  },
  {
   "key": "43181",
@@ -1245,7 +1249,8 @@
   "by": "2021-07-01",
   "old": "CRYSTAL MATTSON",
   "new": "JOE MATTSON",
-  "status": "needs_review"
+  "status": "confirmed",
+  "review": "Two different first names with the same last name: a different person"
  },
  {
   "key": "04028",
@@ -1581,7 +1586,8 @@
   "by": "2021-07-01",
   "old": "KRISTINE KLODOWSKI",
   "new": "ABBY KLODOWSKI",
-  "status": "needs_review"
+  "status": "confirmed",
+  "review": "Two different first names with the same last name: a different person"
  },
  {
   "key": "14038",
@@ -1709,7 +1715,8 @@
   "by": "2021-07-01",
   "old": "JILL RANDALL",
   "new": "JESSICA RANDALL",
-  "status": "needs_review"
+  "status": "confirmed",
+  "review": "Two different first names with the same last name: a different person"
  },
  {
   "key": "20042",
@@ -1749,7 +1756,8 @@
   "by": "2021-07-01",
   "old": "GINA M UDELHOFEN",
   "new": "AMY UDELHOFEN",
-  "status": "needs_review"
+  "status": "confirmed",
+  "review": "Two different first names with the same last name: a different person"
  },
  {
   "key": "22030",
@@ -2525,7 +2533,8 @@
   "by": "2021-07-01",
   "old": "CHRISTOPHER E JENKINS",
   "new": "CHRISTOPHE E JENKINS",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Spelling or spacing of the same name"
  },
  {
   "key": "52181",
@@ -2621,7 +2630,8 @@
   "by": "2021-07-01",
   "old": "MIKE ECKES",
   "new": "APRIL ECKES",
-  "status": "needs_review"
+  "status": "confirmed",
+  "review": "Two different first names with the same last name: a different person"
  },
  {
   "key": "55040",
@@ -2965,7 +2975,8 @@
   "by": "2021-07-01",
   "old": "JEAN MARIE SMITH",
   "new": "AMY L SMITH",
-  "status": "needs_review"
+  "status": "confirmed",
+  "review": "Two different first names with the same last name: a different person"
  },
  {
   "key": "70022",
@@ -3173,7 +3184,8 @@
   "by": "2022-01-13",
   "old": "DEB DORIOTT-KUHNLY",
   "new": "DEBRA DORIOTT-KUHNLY",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Short and long form of the same first name, same last name"
  },
  {
   "key": "08181",
@@ -3605,7 +3617,8 @@
   "by": "2022-01-13",
   "old": "BRITIANY SODA",
   "new": "BRITTANY SODA",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Spelling or spacing of the same name"
  },
  {
   "key": "41106",
@@ -3837,7 +3850,8 @@
   "by": "2022-01-13",
   "old": "JAMES JENNERMAN",
   "new": "JIM JENNERMAN",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Short and long form of the same first name, same last name"
  },
  {
   "key": "55191",
@@ -4541,7 +4555,8 @@
   "by": "2022-04-01",
   "old": "JUDITH ANN HOLLEY",
   "new": "JUDITH ANN RACHICK",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Same first name and same middle name or initial; last name differs. Not checked outside the directory"
  },
  {
   "key": "50176",
@@ -4661,7 +4676,8 @@
   "by": "2022-04-01",
   "old": "CORY WILSON",
   "new": "CORI WILSON",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Spelling or spacing of the same name"
  },
  {
   "key": "65012",
@@ -4693,7 +4709,8 @@
   "by": "2022-04-01",
   "old": "JACKIE PANKAU",
   "new": "JACKIE PANKAU-DANIELS",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "A surname added to or dropped from the same name"
  },
  {
   "key": "66034",
@@ -4717,7 +4734,8 @@
   "by": "2022-04-01",
   "old": "ROBERT M. EICHNER",
   "new": "BOB M EICHNER",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Short and long form of the same first name, same last name"
  },
  {
   "key": "68121",
@@ -5189,7 +5207,8 @@
   "by": "2022-07-12",
   "old": "GEORGER GUYANT",
   "new": "GEORGE GUYANT",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Spelling or spacing of the same name"
  },
  {
   "key": "50034",
@@ -5237,7 +5256,8 @@
   "by": "2022-07-12",
   "old": "DEBORAH BENNETT",
   "new": "KRISTINA BENNETT",
-  "status": "needs_review"
+  "status": "confirmed",
+  "review": "Two different first names with the same last name: a different person"
  },
  {
   "key": "54038",
@@ -5245,7 +5265,8 @@
   "by": "2022-07-12",
   "old": "DEBORAH BENNETT",
   "new": "KRISTINA BENNETT",
-  "status": "needs_review"
+  "status": "confirmed",
+  "review": "Two different first names with the same last name: a different person"
  },
  {
   "key": "54222",
@@ -5797,7 +5818,8 @@
   "by": "2023-01-25",
   "old": "NATE NIEHAUS",
   "new": "NATHAN NIEHAUS",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Short and long form of the same first name, same last name"
  },
  {
   "key": "22106",
@@ -5933,7 +5955,8 @@
   "by": "2023-01-25",
   "old": "FORTUNE M WEAVER",
   "new": "FORTUNE M BERG",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Same first name and same middle name or initial; last name differs. Not checked outside the directory"
  },
  {
   "key": "33002",
@@ -5949,7 +5972,8 @@
   "by": "2023-01-25",
   "old": "MARGARET LANGKAMP",
   "new": "MAGGIE LANGKAMP",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Short and long form of the same first name, same last name"
  },
  {
   "key": "34020",
@@ -6005,7 +6029,8 @@
   "by": "2023-01-25",
   "old": "MACKENZIE REED-KADOW",
   "new": "MACKENZIE REED",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "A surname added to or dropped from the same name"
  },
  {
   "key": "37056",
@@ -6557,7 +6582,8 @@
   "by": "2023-01-25",
   "old": "ELISA CAPPOZZO",
   "new": "ELISA CAPPOZZO KATCH",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "A surname added to or dropped from the same name"
  },
  {
   "key": "68152",
@@ -7005,7 +7031,8 @@
   "by": "2023-07-18",
   "old": "SHELLEY JOLMA",
   "new": "VALERIE JOLMA",
-  "status": "needs_review"
+  "status": "confirmed",
+  "review": "Two different first names with the same last name: a different person"
  },
  {
   "key": "03038",
@@ -7989,7 +8016,8 @@
   "by": "2023-07-18",
   "old": "JUDITH LARSON",
   "new": "AMBER LARSON",
-  "status": "needs_review"
+  "status": "confirmed",
+  "review": "Two different first names with the same last name: a different person"
  },
  {
   "key": "61032",
@@ -8701,7 +8729,8 @@
   "by": "2023-10-11",
   "old": "CHRISTINE ELLIOT",
   "new": "CHRISTINE ELLIOTT",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Spelling or spacing of the same name"
  },
  {
   "key": "58032",
@@ -8925,7 +8954,8 @@
   "by": "2024-02-29",
   "old": "JIM HAGEN",
   "new": "JAMES HAGEN",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Short and long form of the same first name, same last name"
  },
  {
   "key": "06026",
@@ -8957,7 +8987,8 @@
   "by": "2024-02-29",
   "old": "KATE ODDEN",
   "new": "REBECCA ODDEN",
-  "status": "needs_review"
+  "status": "confirmed",
+  "review": "Two different first names with the same last name: a different person"
  },
  {
   "key": "08136",
@@ -8981,7 +9012,8 @@
   "by": "2024-02-29",
   "old": "TRACY LARSON",
   "new": "TRACEY LARSON",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Spelling or spacing of the same name"
  },
  {
   "key": "09036",
@@ -9053,7 +9085,8 @@
   "by": "2024-02-29",
   "old": "COURTNEY BUETHIN",
   "new": "COURTNEY BEUTHIN",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Spelling or spacing of the same name"
  },
  {
   "key": "13040",
@@ -9445,7 +9478,8 @@
   "by": "2024-02-29",
   "old": "DAWN VANARK",
   "new": "DAWN VAN ARK",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Spelling or spacing of the same name"
  },
  {
   "key": "45018",
@@ -9797,7 +9831,8 @@
   "by": "2024-02-29",
   "old": "ELISA CAPPOZZO KATCH",
   "new": "ELISA CAPPOZZO",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "A surname added to or dropped from the same name"
  },
  {
   "key": "68161",
@@ -10501,7 +10536,8 @@
   "by": "2024-09-05",
   "old": "DEBBIE SWANSON",
   "new": "STEVEN SWANSON",
-  "status": "needs_review"
+  "status": "confirmed",
+  "review": "Two different first names with the same last name: a different person"
  },
  {
   "key": "50171",
@@ -10597,7 +10633,8 @@
   "by": "2024-09-05",
   "old": "ELIZABETH KLEIN",
   "new": "CHRIS KLEIN",
-  "status": "needs_review"
+  "status": "confirmed",
+  "review": "Two different first names with the same last name: a different person"
  },
  {
   "key": "58022",
@@ -10877,7 +10914,8 @@
   "by": "2024-11-03",
   "old": "DAWN A MOLLER",
   "new": "DAWN A LEASER",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Same first name and same middle name or initial; last name differs. Not checked outside the directory"
  },
  {
   "key": "39028",
@@ -11301,7 +11339,8 @@
   "by": "2025-01-07",
   "old": "DEBRA TRETSVER",
   "new": "DEBRA TRETSVEN",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Spelling or spacing of the same name"
  },
  {
   "key": "50171",
@@ -11461,7 +11500,8 @@
   "by": "2025-01-07",
   "old": "SUSAN SNYDER",
   "new": "ALEX SNYDER",
-  "status": "needs_review"
+  "status": "confirmed",
+  "review": "Two different first names with the same last name: a different person"
  },
  {
   "key": "72012",
@@ -11909,7 +11949,8 @@
   "by": "2025-07-15",
   "old": "CARRIE L JOHNSON",
   "new": "CARRIE L BROWN",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Same first name and same middle name or initial; last name differs. Not checked outside the directory"
  },
  {
   "key": "18008",
@@ -11965,7 +12006,8 @@
   "by": "2025-07-15",
   "old": "SANDRA KOLLMANN",
   "new": "AMANDA KOLLMANN",
-  "status": "needs_review"
+  "status": "confirmed",
+  "review": "Two different first names with the same last name: a different person"
  },
  {
   "key": "20036",
@@ -12797,7 +12839,8 @@
   "by": "2025-07-15",
   "old": "AMANDA FREDRICK",
   "new": "APRIL FREDRICK",
-  "status": "needs_review"
+  "status": "confirmed",
+  "review": "Two different first names with the same last name: a different person"
  },
  {
   "key": "56106",
@@ -13309,7 +13352,8 @@
   "by": "2026-12-09",
   "old": "VICKIE BUCK",
   "new": "VICKI BUCK",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Spelling or spacing of the same name"
  },
  {
   "key": "03038",
@@ -13333,7 +13377,8 @@
   "by": "2026-12-09",
   "old": "KARA NORBERG",
   "new": "LISA NORBERG",
-  "status": "needs_review"
+  "status": "confirmed",
+  "review": "Two different first names with the same last name: a different person"
  },
  {
   "key": "03111",
@@ -13373,7 +13418,8 @@
   "by": "2026-12-09",
   "old": "KATHLEEN BAY",
   "new": "KATHY BAY",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Short and long form of the same first name, same last name"
  },
  {
   "key": "04046",
@@ -14125,7 +14171,8 @@
   "by": "2026-12-09",
   "old": "SARA J OLSON",
   "new": "SARA J AKINS",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Same first name and same middle name or initial; last name differs. Not checked outside the directory"
  },
  {
   "key": "25028",
@@ -14285,7 +14332,8 @@
   "by": "2026-12-09",
   "old": "CHRIS MCGLYNN",
   "new": "CHRISTINA MCGLYNN",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Short and long form of the same first name, same last name"
  },
  {
   "key": "33181",
@@ -14413,7 +14461,8 @@
   "by": "2026-12-09",
   "old": "JOAN MARY WAWRZASZEK",
   "new": "JOAN M FRAAZA",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Same first name and same middle name or initial; last name differs. Not checked outside the directory"
  },
  {
   "key": "37145",
@@ -14701,7 +14750,8 @@
   "by": "2026-12-09",
   "old": "CHRIS JENKINS",
   "new": "CHRISTOPHE JENKINS",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Short and long form of the same first name, same last name"
  },
  {
   "key": "46008",
@@ -14765,7 +14815,8 @@
   "by": "2026-12-09",
   "old": "DAN BOOTZ",
   "new": "DANIEL BOOTZ",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Short and long form of the same first name, same last name"
  },
  {
   "key": "50171",
@@ -14925,7 +14976,8 @@
   "by": "2026-12-09",
   "old": "TRACEY LARSON",
   "new": "TRACEY LARSEN",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Spelling or spacing of the same name"
  },
  {
   "key": "55038",
@@ -15013,7 +15065,8 @@
   "by": "2026-12-09",
   "old": "BECKY S EGGEN",
   "new": "BECKY S MEASNER",
-  "status": "needs_review"
+  "status": "same_person",
+  "review": "Same first name and same middle name or initial; last name differs. Not checked outside the directory"
  },
  {
   "key": "57002",

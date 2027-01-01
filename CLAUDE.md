@@ -64,8 +64,8 @@ clerk change, and the new record has no earlier history.
 multi_county, clerk, title, last_update}]}`. Names are as printed, in capitals.
 
 `events.json`: `[{key, after, by, old, new, status}]`. The change happened
-after snapshot `after` and by snapshot `by`. `status` is `confirmed` or
-`needs_review`.
+after snapshot `after` and by snapshot `by`. `status` is `confirmed`,
+`needs_review` or `same_person`; a reviewed event also has `review`, the basis.
 
 `public/data/index.json`: `{source, snapshots[], municipalities,
 confirmed_changes, municipalities_with_change, pending_review, counties:
@@ -84,6 +84,16 @@ Names are compared on first and last word, after dropping `. , ( )` and a
 trailing JR, SR, II, III or IV. Both differ: confirmed. Only one differs:
 `needs_review`, excluded from every count, listed in `docs/review-queue.md`.
 Neither differs (a middle name or initial changed): no event.
+
+`reviews.json` holds decisions on held events: `[{key, by, decision, reason}]`,
+`decision` is `confirmed` (counts as a change) or `same_person` (not a
+change). `diff_snapshots.py` applies them and raises on a decision that
+matches no held event. It carries no names. Decided on Jan. 1, 2027, from the
+names alone: 36 same person (spelling, short form of a first name, a surname
+added or dropped, or same first and middle name with a new last name) and 17
+confirmed (two different first names under one last name). The 53 left share
+a first name and differ in last name with nothing else to go on; they need a
+check outside the directory.
 
 ## Privacy rules (non-negotiable)
 
@@ -139,6 +149,6 @@ The page posts `{ source: "wpr-clerk-ledger", height }` to its parent.
 ## Not verified
 
 - That the old PDF address keeps working after WEC posts a new file. (The fetch itself does work from GitHub's servers; a manual run on Jan. 1, 2027 downloaded and parsed the file.)
-- Any needs_review event. Nobody has checked the queue.
+- The 53 events still in review, and the 7 marked same person on a matching middle name alone (Hatley's is one).
 - Whether changes inside a long gap hide a second change in the same municipality.
-- Votebeat and Wisconsin Watch reported 13 new Marathon County clerks since the April 2025 election (as of Feb. 2026). This data shows 8 confirmed changes whose record date is April 28, 2025, plus 2 more dated by Feb. 2026, so 10. The likely gap: two clerks in one gap show as one change, one February 2026 entry is in review (Hatley), and cross-county municipalities filed under other counties are not in Marathon's list. None of that was confirmed against the county clerk's list.
+- Votebeat and Wisconsin Watch reported 13 new Marathon County clerks since the April 2025 election (as of Feb. 2026). This data shows 8 confirmed changes whose record date is April 28, 2025, plus 2 more dated by Feb. 2026, so 10. The likely gap: two clerks in one gap show as one change, one February 2026 entry (Hatley) has a new last name with the same first and middle name and is treated as the same person, and cross-county municipalities filed under other counties are not in Marathon's list. None of that was confirmed against the county clerk's list.
