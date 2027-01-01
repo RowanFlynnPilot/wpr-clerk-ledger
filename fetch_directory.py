@@ -11,7 +11,7 @@ import sys
 import urllib.request
 from pathlib import Path
 
-from clerk_parser import USER_AGENT, load_snapshots, parse_pdf, save_snapshot
+from clerk_parser import SNAPSHOTS, USER_AGENT, load_snapshots, parse_pdf, save_snapshot
 
 
 def main():
@@ -23,8 +23,10 @@ def main():
         raise SystemExit(f"{url} did not return a PDF")
     parsed = parse_pdf(data)
 
+    # A report date already on file was checked when it was first written.
+    on_file = (SNAPSHOTS / f"{parsed['date']}.json").exists()
     prior = [s for s in load_snapshots() if s["date"] < parsed["date"]]
-    if prior and prior[-1]["count"] != len(parsed["municipalities"]):
+    if not on_file and prior and prior[-1]["count"] != len(parsed["municipalities"]):
         old = {m["key"] for m in prior[-1]["municipalities"]}
         new = {m["key"] for m in parsed["municipalities"]}
         raise SystemExit(

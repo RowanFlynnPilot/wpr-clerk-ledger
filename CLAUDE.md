@@ -116,6 +116,7 @@ The page posts `{ source: "wpr-clerk-ledger", height }` to its parent.
 - Every row is labelled `CLERK:`; no other title appears in any snapshot, so `title` is always "Clerk".
 - No row in any snapshot has an empty clerk name. If one appears the parser raises; decide then how a vacancy should show.
 - Municipality count moves with incorporations and dissolutions: 1,857 (Feb. 2020), 1,860 (July 2021), 1,851 (2022), 1,849 (2023-25), 1,848 (Dec. 2026).
+- Dec. 9, 2026 against July 15, 2025: Village of French Island (32125) added; Town of Campbell (32008) and Town of Bloomfield (65002) gone. Reviewed and accepted when the first live snapshot was written.
 - WEC published the file under three folders since 2020; `backfill_history.py` lists them.
 - The Internet Archive has no readable capture after July 15, 2025 (later attempts got the browser check), so the last gap runs 17 months to Dec. 9, 2026. There is no capture for 2021 Q1, Q2, Q4, 2022 Q4, 2025 Q2 or Q4.
 - The Archive's search refuses a request with no client name and refuses domain-wide searches; the script names itself and searches by folder.
@@ -137,7 +138,7 @@ The page posts `{ source: "wpr-clerk-ledger", height }` to its parent.
 
 ## Not verified
 
-- That the old PDF address keeps working after WEC posts a new file.
+- That the old PDF address keeps working after WEC posts a new file. (The fetch itself does work from GitHub's servers; a manual run on Jan. 1, 2027 downloaded and parsed the file.)
 - Any needs_review event. Nobody has checked the queue.
 - Whether changes inside a long gap hide a second change in the same municipality.
 - Votebeat and Wisconsin Watch reported 13 new Marathon County clerks since the April 2025 election (as of Feb. 2026). This data shows 8 confirmed changes whose record date is April 28, 2025, plus 2 more dated by Feb. 2026, so 10. The likely gap: two clerks in one gap show as one change, one February 2026 entry is in review (Hatley), and cross-county municipalities filed under other counties are not in Marathon's list. None of that was confirmed against the county clerk's list.
