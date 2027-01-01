@@ -24,6 +24,12 @@
   "reason": "Spelling or spacing of the same name"
  },
  {
+  "key": "03036",
+  "by": "2020-10-26",
+  "decision": "same_person",
+  "reason": "The October and November 2020 town board minutes list the clerk among those present under the earlier surname and are signed by the clerk under the later one. Checked Jan. 1, 2027"
+ },
+ {
   "key": "42022",
   "by": "2020-10-26",
   "decision": "same_person",
@@ -70,6 +76,12 @@
   "by": "2021-07-01",
   "decision": "same_person",
   "reason": "Town's 2024 information sheet uses both names for the clerk; a 2025 notice is signed with the earlier last name as a middle initial. Checked Jan. 1, 2027"
+ },
+ {
+  "key": "41131",
+  "by": "2021-07-01",
+  "decision": "same_person",
+  "reason": "Village board minutes from May 4 to July 21, 2021 list the clerk in attendance under the earlier surname and are signed by the village clerk under the later one. Checked Jan. 1, 2027"
  },
  {
   "key": "52121",
@@ -214,6 +226,12 @@
   "by": "2023-01-25",
   "decision": "same_person",
   "reason": "A surname added to or dropped from the same name"
+ },
+ {
+  "key": "69261",
+  "by": "2023-01-25",
+  "decision": "same_person",
+  "reason": "The Nov. 15, 2022 council minutes name the city clerk under both surnames: the earlier one in the roll of those present and in the body, the later one on each signature. Checked Jan. 1, 2027"
  },
  {
   "key": "02026",
