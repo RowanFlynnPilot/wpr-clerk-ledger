@@ -552,6 +552,12 @@
   "reason": "Town minutes of July 9, 2026 are signed with the later name, 'fka' the earlier one. Checked Jan. 1, 2027"
  },
  {
+  "key": "54018",
+  "by": "2026-12-09",
+  "decision": "confirmed",
+  "reason": "Two different first names under one last name, and every contact line in the directory, including the municipal address, changed with the name. Compared in memory; no contact details kept. No document shows two people. Accepted by Rowan, Jan. 1, 2027"
+ },
+ {
   "key": "55026",
   "by": "2026-12-09",
   "decision": "same_person",

@@ -2,7 +2,7 @@
 
 Name differences the rule does not treat as a confirmed clerk change: only the first name or only the last name differs. They are excluded from every count until someone checks them. Written by diff_snapshots.py.
 
-11 events.
+10 events.
 
 | HINDI | Municipality | County | After | By | Earlier name | Later name |
 |---|---|---|---|---|---|---|
@@ -16,11 +16,10 @@ Name differences the rule does not treat as a confirmed clerk change: only the f
 | 25176 | Village of Rewey | Iowa | 2025-07-15 | 2026-12-09 | HANNAH STEVENS | HANNAH EINERSON |
 | 37060 | Town of Norrie | Marathon | 2025-07-15 | 2026-12-09 | CARLA KING | CARLA GEORGI |
 | 49151 | Village of Milltown | Polk | 2025-07-15 | 2026-12-09 | AMY ALBRECHT | AMY FOELLER |
-| 54018 | Town of Johnstown | Rock | 2025-07-15 | 2026-12-09 | MARY J MAWHINNEY | KAT MAWHINNEY |
 
 ## Decided
 
-95 events settled in reviews.json. "confirmed" counts as a clerk change; "same_person" does not.
+96 events settled in reviews.json. "confirmed" counts as a clerk change; "same_person" does not.
 
 | HINDI | Municipality | County | After | By | Earlier name | Later name | Decision | Basis |
 |---|---|---|---|---|---|---|---|---|
@@ -116,6 +115,7 @@ Name differences the rule does not treat as a confirmed clerk change: only the f
 | 49106 | Village of Balsam Lake | Polk | 2025-07-15 | 2026-12-09 | AMY VANDEBRAKE | AMY WILSON | same_person | Labor committee minutes of Aug. 25, 2025 name the clerk-treasurer under the later surname in a wage motion and are signed under the earlier one; board minutes switch between May and June 2025 with no appointment recorded. Checked Jan. 1, 2027 |
 | 50161 | Village of Nelsonville | Portage | 2025-07-15 | 2026-12-09 | DAN BOOTZ | DANIEL BOOTZ | same_person | Short and long form of the same first name, same last name |
 | 51026 | Town of Lake | Price | 2025-07-15 | 2026-12-09 | ANGELA SALES | ANGELA NEECK | same_person | Town minutes of July 9, 2026 are signed with the later name, 'fka' the earlier one. Checked Jan. 1, 2027 |
+| 54018 | Town of Johnstown | Rock | 2025-07-15 | 2026-12-09 | MARY J MAWHINNEY | KAT MAWHINNEY | confirmed | Two different first names under one last name, and every contact line in the directory, including the municipal address, changed with the name. Compared in memory; no contact details kept. No document shows two people. Accepted by Rowan, Jan. 1, 2027 |
 | 55026 | Town of Murry | Rusk | 2025-07-15 | 2026-12-09 | TRACEY LARSON | TRACEY LARSEN | same_person | Spelling or spacing of the same name |
 | 56236 | City of Hudson | St. Croix | 2025-07-15 | 2026-12-09 | BECKY S EGGEN | BECKY S MEASNER | same_person | Same first name and same middle name or initial; last name differs. Not checked outside the directory |
 | 69024 | Town of Lind | Waupaca | 2025-07-15 | 2026-12-09 | COLLEEN MCCOY | COLLEEN DAYTON | same_person | Town minutes of May 11, 2026 use both surnames, with the same initial, for the clerk in one document; no appointment recorded. Checked Jan. 1, 2027 |
