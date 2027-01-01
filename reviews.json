@@ -6,6 +6,12 @@
   "reason": "Spelling or spacing of the same name"
  },
  {
+  "key": "68107",
+  "by": "2020-05-11",
+  "decision": "same_person",
+  "reason": "Village board packet of Feb. 2023 carries both surnames for the administrator/clerk. Checked Jan. 1, 2027"
+ },
+ {
   "key": "56182",
   "by": "2020-07-10",
   "decision": "same_person",
@@ -22,6 +28,18 @@
   "by": "2020-10-26",
   "decision": "same_person",
   "reason": "Spelling or spacing of the same name"
+ },
+ {
+  "key": "68032",
+  "by": "2020-10-26",
+  "decision": "confirmed",
+  "reason": "News report of Oct. 14, 2020: the earlier clerk resigned in August and the later one, clerk of another town, was brought in. A third clerk served briefly in between. Checked Jan. 1, 2027"
+ },
+ {
+  "key": "68195",
+  "by": "2020-10-26",
+  "decision": "confirmed",
+  "reason": "News report of Oct. 14, 2020: the earlier clerk resigned in August and the later one, clerk of another town, was brought in. A third clerk served briefly in between. Checked Jan. 1, 2027"
  },
  {
   "key": "04020",
@@ -48,6 +66,12 @@
   "reason": "Two different first names with the same last name: a different person"
  },
  {
+  "key": "28026",
+  "by": "2021-07-01",
+  "decision": "same_person",
+  "reason": "Town's 2024 information sheet uses both names for the clerk; a 2025 notice is signed with the earlier last name as a middle initial. Checked Jan. 1, 2027"
+ },
+ {
   "key": "52121",
   "by": "2021-07-01",
   "decision": "same_person",
@@ -70,6 +94,12 @@
   "by": "2022-01-13",
   "decision": "same_person",
   "reason": "Short and long form of the same first name, same last name"
+ },
+ {
+  "key": "13014",
+  "by": "2022-01-13",
+  "decision": "same_person",
+  "reason": "Town minutes of Oct. 27, 2021 use both surnames for the administrator/clerk in one document. Checked Jan. 1, 2027"
  },
  {
   "key": "39161",
@@ -150,6 +180,18 @@
   "reason": "A surname added to or dropped from the same name"
  },
  {
+  "key": "45020",
+  "by": "2023-01-25",
+  "decision": "same_person",
+  "reason": "Town annual meeting minutes of April 18, 2023 use both surnames for the town clerk in one document. Checked Jan. 1, 2027"
+ },
+ {
+  "key": "52276",
+  "by": "2023-01-25",
+  "decision": "same_person",
+  "reason": "A Sept. 2022 state decision letter is addressed to the city clerk under the later name, 'formerly' the earlier one (wording seen in a search result, not opened). Checked Jan. 1, 2027"
+ },
+ {
   "key": "68010",
   "by": "2023-01-25",
   "decision": "same_person",
@@ -166,6 +208,12 @@
   "by": "2023-07-18",
   "decision": "confirmed",
   "reason": "Two different first names with the same last name: a different person"
+ },
+ {
+  "key": "43265",
+  "by": "2023-10-11",
+  "decision": "same_person",
+  "reason": "A city notice of April 2026 gives both surnames for the city administrator. Checked Jan. 1, 2027"
  },
  {
   "key": "57014",
@@ -204,10 +252,28 @@
   "reason": "Spelling or spacing of the same name"
  },
  {
+  "key": "67131",
+  "by": "2024-02-29",
+  "decision": "same_person",
+  "reason": "Her own statement in a Jan. 2024 state complaint response: known by the earlier name before a recent wedding. Checked Jan. 1, 2027"
+ },
+ {
   "key": "68149",
   "by": "2024-02-29",
   "decision": "same_person",
   "reason": "A surname added to or dropped from the same name"
+ },
+ {
+  "key": "35026",
+  "by": "2024-04-19",
+  "decision": "same_person",
+  "reason": "Town minutes in 2024 and 2025 use both surnames for the clerk within single documents; no appointment recorded. Checked Jan. 1, 2027"
+ },
+ {
+  "key": "39022",
+  "by": "2024-09-05",
+  "decision": "same_person",
+  "reason": "Jan. 2024 town minutes are signed under the later name; the file's author field carries the earlier one. Checked Jan. 1, 2027"
  },
  {
   "key": "49022",
@@ -234,6 +300,12 @@
   "reason": "Spelling or spacing of the same name"
  },
  {
+  "key": "51026",
+  "by": "2025-01-07",
+  "decision": "same_person",
+  "reason": "Town minutes of Oct. 2024 are signed with the later name, 'formerly' the earlier one. Checked Jan. 1, 2027"
+ },
+ {
   "key": "71004",
   "by": "2025-01-07",
   "decision": "confirmed",
@@ -256,6 +328,12 @@
   "by": "2025-07-15",
   "decision": "confirmed",
   "reason": "Two different first names with the same last name: a different person"
+ },
+ {
+  "key": "71121",
+  "by": "2025-07-15",
+  "decision": "same_person",
+  "reason": "Nov. 10, 2025 board minutes thank the former clerk, under the later name, for five years of service; the file's author field carries the earlier name. Checked Jan. 1, 2027"
  },
  {
   "key": "03034",
@@ -282,6 +360,18 @@
   "reason": "Same first name and same middle name or initial; last name differs. Not checked outside the directory"
  },
  {
+  "key": "25101",
+  "by": "2026-12-09",
+  "decision": "confirmed",
+  "reason": "The village's clerk-treasurer page lists both people at once, one as interim clerk/treasurer and one as village clerk. Checked Jan. 1, 2027"
+ },
+ {
+  "key": "29111",
+  "by": "2026-12-09",
+  "decision": "same_person",
+  "reason": "Village minutes of Sept. and Oct. 2025 use both surnames for the clerk in one document. Checked Jan. 1, 2027"
+ },
+ {
   "key": "33131",
   "by": "2026-12-09",
   "decision": "same_person",
@@ -306,6 +396,12 @@
   "reason": "Short and long form of the same first name, same last name"
  },
  {
+  "key": "51026",
+  "by": "2026-12-09",
+  "decision": "same_person",
+  "reason": "Town minutes of July 9, 2026 are signed with the later name, 'fka' the earlier one. Checked Jan. 1, 2027"
+ },
+ {
   "key": "55026",
   "by": "2026-12-09",
   "decision": "same_person",
@@ -316,5 +412,11 @@
   "by": "2026-12-09",
   "decision": "same_person",
   "reason": "Same first name and same middle name or initial; last name differs. Not checked outside the directory"
+ },
+ {
+  "key": "69024",
+  "by": "2026-12-09",
+  "decision": "same_person",
+  "reason": "Town minutes of May 11, 2026 use both surnames, with the same initial, for the clerk in one document; no appointment recorded. Checked Jan. 1, 2027"
  }
 ]
