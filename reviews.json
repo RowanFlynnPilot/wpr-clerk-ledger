@@ -126,6 +126,12 @@
   "reason": "Town minutes of Oct. 27, 2021 use both surnames for the administrator/clerk in one document. Checked Jan. 1, 2027"
  },
  {
+  "key": "22048",
+  "by": "2022-01-13",
+  "decision": "same_person",
+  "reason": "In the directory itself, the clerk's mailing address and phone changed when the previous clerk left, so the listing is the clerk's own, and both are identical under the earlier and later surnames. Compared in memory on Jan. 1, 2027; no contact details kept"
+ },
+ {
   "key": "39161",
   "by": "2022-01-13",
   "decision": "same_person",
@@ -222,6 +228,12 @@
   "reason": "A surname added to or dropped from the same name"
  },
  {
+  "key": "37126",
+  "by": "2023-01-25",
+  "decision": "same_person",
+  "reason": "In the directory itself, the clerk's mailing address and phone changed when the previous clerk left, so the listing is the clerk's own, and both are identical under the earlier and later surnames. Compared in memory on Jan. 1, 2027; no contact details kept"
+ },
+ {
   "key": "45020",
   "by": "2023-01-25",
   "decision": "same_person",
@@ -286,6 +298,12 @@
   "by": "2023-10-11",
   "decision": "same_person",
   "reason": "Continuity only, accepted by Rowan: town minutes are signed by the clerk/treasurer under the earlier surname through July 13, 2023 and under the later one from Aug. 10, with no appointment or resignation recorded. No document links the names. Decided Jan. 1, 2027"
+ },
+ {
+  "key": "02016",
+  "by": "2024-02-29",
+  "decision": "same_person",
+  "reason": "In the directory itself, the clerk's mailing address and phone changed when the previous clerk left, so the listing is the clerk's own, and both are identical under the earlier and later surnames. Compared in memory on Jan. 1, 2027; no contact details kept"
  },
  {
   "key": "06024",
@@ -490,6 +508,12 @@
   "by": "2026-12-09",
   "decision": "same_person",
   "reason": "Short and long form of the same first name, same last name"
+ },
+ {
+  "key": "34018",
+  "by": "2026-12-09",
+  "decision": "same_person",
+  "reason": "In the directory itself, the clerk's mailing address and phone changed when the previous clerk left, so the listing is the clerk's own, and both are identical under the earlier and later surnames. Compared in memory on Jan. 1, 2027; no contact details kept"
  },
  {
   "key": "37136",
