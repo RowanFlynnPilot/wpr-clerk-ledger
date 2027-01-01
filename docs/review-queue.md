@@ -2,7 +2,7 @@
 
 Name differences the rule does not treat as a confirmed clerk change: only the first name or only the last name differs. They are excluded from every count until someone checks them. Written by diff_snapshots.py.
 
-17 events.
+16 events.
 
 | HINDI | Municipality | County | After | By | Earlier name | Later name |
 |---|---|---|---|---|---|---|
@@ -17,7 +17,6 @@ Name differences the rule does not treat as a confirmed clerk change: only the f
 | 72178 | Village of Rudolph | Wood | 2022-07-12 | 2023-01-25 | KRISTINA HAYES | KRISTINA REBARCHEK |
 | 12151 | Village of Mt. Sterling | Crawford | 2023-04-03 | 2023-07-18 | KIMBERLY SPROSTY | KIMBERLY JONES |
 | 02016 | Town of Marengo | Ashland | 2023-10-11 | 2024-02-29 | KIMBERLY CAMPY | KIMBERLY PADJEN |
-| 52104 | Village of Caledonia | Racine | 2024-11-03 | 2025-01-07 | JENNIFER OLSEN | JENNIFER BASS |
 | 25176 | Village of Rewey | Iowa | 2025-07-15 | 2026-12-09 | HANNAH STEVENS | HANNAH EINERSON |
 | 34018 | Town of Parrish | Langlade | 2025-07-15 | 2026-12-09 | HANNAH SAMSA | HANNAH WILLIAMS |
 | 37060 | Town of Norrie | Marathon | 2025-07-15 | 2026-12-09 | CARLA KING | CARLA GEORGI |
@@ -26,7 +25,7 @@ Name differences the rule does not treat as a confirmed clerk change: only the f
 
 ## Decided
 
-89 events settled in reviews.json. "confirmed" counts as a clerk change; "same_person" does not.
+90 events settled in reviews.json. "confirmed" counts as a clerk change; "same_person" does not.
 
 | HINDI | Municipality | County | After | By | Earlier name | Later name | Decision | Basis |
 |---|---|---|---|---|---|---|---|---|
@@ -97,6 +96,7 @@ Name differences the rule does not treat as a confirmed clerk change: only the f
 | 34032 | Town of Vilas | Langlade | 2024-09-05 | 2024-11-03 | DAWN A MOLLER | DAWN A LEASER | same_person | Same first name and same middle name or initial; last name differs. Not checked outside the directory |
 | 49030 | Town of Laketown | Polk | 2024-11-03 | 2025-01-07 | DEBRA TRETSVER | DEBRA TRETSVEN | same_person | Spelling or spacing of the same name |
 | 51026 | Town of Lake | Price | 2024-11-03 | 2025-01-07 | ANGELA HILGART | ANGELA SALES | same_person | Town minutes of Oct. 2024 are signed with the later name, 'formerly' the earlier one. Checked Jan. 1, 2027 |
+| 52104 | Village of Caledonia | Racine | 2024-11-03 | 2025-01-07 | JENNIFER OLSEN | JENNIFER BASS | same_person | The village board packet for Nov. 12, 2024 uses both surnames for the village clerk: the Oct. 22 minutes in it are signed under the earlier one and the resolutions for that night are attested under the later one, with no clerk appointment on the agenda. Checked Jan. 1, 2027 |
 | 71004 | Town of Black Wolf | Winnebago | 2024-11-03 | 2025-01-07 | SUSAN SNYDER | ALEX SNYDER | confirmed | Two different first names with the same last name: a different person |
 | 17111 | Village of Colfax | Dunn | 2025-01-07 | 2025-07-15 | CARRIE L JOHNSON | CARRIE L BROWN | same_person | Same first name and same middle name or initial; last name differs. Not checked outside the directory |
 | 20022 | Town of Friendship | Fond du Lac | 2025-01-07 | 2025-07-15 | SANDRA KOLLMANN | AMANDA KOLLMANN | confirmed | Two different first names with the same last name: a different person |

@@ -402,6 +402,12 @@
   "reason": "Town minutes of Oct. 2024 are signed with the later name, 'formerly' the earlier one. Checked Jan. 1, 2027"
  },
  {
+  "key": "52104",
+  "by": "2025-01-07",
+  "decision": "same_person",
+  "reason": "The village board packet for Nov. 12, 2024 uses both surnames for the village clerk: the Oct. 22 minutes in it are signed under the earlier one and the resolutions for that night are attested under the later one, with no clerk appointment on the agenda. Checked Jan. 1, 2027"
+ },
+ {
   "key": "71004",
   "by": "2025-01-07",
   "decision": "confirmed",
