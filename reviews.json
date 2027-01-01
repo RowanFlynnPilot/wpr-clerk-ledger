@@ -114,6 +114,12 @@
   "reason": "Short and long form of the same first name, same last name"
  },
  {
+  "key": "64012",
+  "by": "2022-01-13",
+  "decision": "same_person",
+  "reason": "An archived copy of the town site's author page, filed under the earlier surname, displays the later name as clerk/treasurer. Checked Jan. 1, 2027"
+ },
+ {
   "key": "50020",
   "by": "2022-04-01",
   "decision": "same_person",
@@ -202,6 +208,12 @@
   "by": "2023-07-18",
   "decision": "confirmed",
   "reason": "Two different first names with the same last name: a different person"
+ },
+ {
+  "key": "09281",
+  "by": "2023-07-18",
+  "decision": "same_person",
+  "reason": "A June 2023 city notice names the clerk/treasurer under the later surname with an office contact under the earlier one; October 2023 agendas are posted under each name in turn. Checked Jan. 1, 2027"
  },
  {
   "key": "61028",
@@ -388,6 +400,12 @@
   "by": "2026-12-09",
   "decision": "same_person",
   "reason": "Short and long form of the same first name, same last name"
+ },
+ {
+  "key": "47171",
+  "by": "2026-12-09",
+  "decision": "same_person",
+  "reason": "July 13, 2026 minutes list the clerk under the earlier name; Aug. 17 minutes, signed under the later name, record the board congratulating the clerk on her recent nuptials. Checked Jan. 1, 2027"
  },
  {
   "key": "50161",

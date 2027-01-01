@@ -2,7 +2,7 @@
 
 Name differences the rule does not treat as a confirmed clerk change: only the first name or only the last name differs. They are excluded from every count until someone checks them. Written by diff_snapshots.py.
 
-36 events.
+33 events.
 
 | HINDI | Municipality | County | After | By | Earlier name | Later name |
 |---|---|---|---|---|---|---|
@@ -15,7 +15,6 @@ Name differences the rule does not treat as a confirmed clerk change: only the f
 | 12181 | Village of Soldiers Grove | Crawford | 2021-07-01 | 2022-01-13 | KAITLYNN GANDER | KAITLYNN OTT |
 | 22048 | Town of Patch Grove | Grant | 2021-07-01 | 2022-01-13 | KELSEY YAGER | KELSEY STEFFENSMEIER |
 | 51272 | City of Phillips | Price | 2021-07-01 | 2022-01-13 | SHELBY PROCHNOW | SHELBY KOSMER |
-| 64012 | Town of Land O- Lakes | Vilas | 2021-07-01 | 2022-01-13 | LYNN BYBEE | LYNN JOLIN |
 | 27151 | Village of Melrose | Jackson | 2022-01-13 | 2022-04-01 | CASIE RENNING | CASIE COTTONE |
 | 68146 | Village of Lac La Belle | Waukesha | 2022-01-13 | 2022-04-01 | LORI BOYER | LORI SCHIEK |
 | 45012 | Town of Dale | Outagamie | 2022-04-01 | 2022-07-12 | JENNY DEZEEUW | JENNY HUNT |
@@ -23,7 +22,6 @@ Name differences the rule does not treat as a confirmed clerk change: only the f
 | 54012 | Town of Fulton | Rock | 2022-07-12 | 2023-01-25 | TARA HANLEY | TARA REILLY |
 | 69261 | City of New London | Waupaca | 2022-07-12 | 2023-01-25 | NICOLE LEMKE | NICOLE RYERSON |
 | 72178 | Village of Rudolph | Wood | 2022-07-12 | 2023-01-25 | KRISTINA HAYES | KRISTINA REBARCHEK |
-| 09281 | City of Stanley | Chippewa | 2023-04-03 | 2023-07-18 | NICOLE THIEL | NICOLE PILGRIM |
 | 12151 | Village of Mt. Sterling | Crawford | 2023-04-03 | 2023-07-18 | KIMBERLY SPROSTY | KIMBERLY JONES |
 | 62028 | Town of Trempealeau | Trempealeau | 2023-07-18 | 2023-10-11 | SHILOH SOBOTTA | SHILOH MARTHALER |
 | 02016 | Town of Marengo | Ashland | 2023-10-11 | 2024-02-29 | KIMBERLY CAMPY | KIMBERLY PADJEN |
@@ -38,14 +36,13 @@ Name differences the rule does not treat as a confirmed clerk change: only the f
 | 25176 | Village of Rewey | Iowa | 2025-07-15 | 2026-12-09 | HANNAH STEVENS | HANNAH EINERSON |
 | 34018 | Town of Parrish | Langlade | 2025-07-15 | 2026-12-09 | HANNAH SAMSA | HANNAH WILLIAMS |
 | 37060 | Town of Norrie | Marathon | 2025-07-15 | 2026-12-09 | CARLA KING | CARLA GEORGI |
-| 47171 | Village of Pepin | Pepin | 2025-07-15 | 2026-12-09 | JULIE WHEELER | JULIE FAYERWEATHER |
 | 49106 | Village of Balsam Lake | Polk | 2025-07-15 | 2026-12-09 | AMY VANDEBRAKE | AMY WILSON |
 | 49151 | Village of Milltown | Polk | 2025-07-15 | 2026-12-09 | AMY ALBRECHT | AMY FOELLER |
 | 54018 | Town of Johnstown | Rock | 2025-07-15 | 2026-12-09 | MARY J MAWHINNEY | KAT MAWHINNEY |
 
 ## Decided
 
-70 events settled in reviews.json. "confirmed" counts as a clerk change; "same_person" does not.
+73 events settled in reviews.json. "confirmed" counts as a clerk change; "same_person" does not.
 
 | HINDI | Municipality | County | After | By | Earlier name | Later name | Decision | Basis |
 |---|---|---|---|---|---|---|---|---|
@@ -68,6 +65,7 @@ Name differences the rule does not treat as a confirmed clerk change: only the f
 | 13014 | Town of Burke | Dane | 2021-07-01 | 2022-01-13 | PJ MONSON | PJ LENTZ | same_person | Town minutes of Oct. 27, 2021 use both surnames for the administrator/clerk in one document. Checked Jan. 1, 2027 |
 | 39161 | Village of Neshkoro | Marquette | 2021-07-01 | 2022-01-13 | BRITIANY SODA | BRITTANY SODA | same_person | Spelling or spacing of the same name |
 | 55006 | Town of Big Falls | Rusk | 2021-07-01 | 2022-01-13 | JAMES JENNERMAN | JIM JENNERMAN | same_person | Short and long form of the same first name, same last name |
+| 64012 | Town of Land O- Lakes | Vilas | 2021-07-01 | 2022-01-13 | LYNN BYBEE | LYNN JOLIN | same_person | An archived copy of the town site's author page, filed under the earlier surname, displays the later name as clerk/treasurer. Checked Jan. 1, 2027 |
 | 50020 | Town of Hull | Portage | 2022-01-13 | 2022-04-01 | JUDITH ANN HOLLEY | JUDITH ANN RACHICK | same_person | Same first name and same middle name or initial; last name differs. Not checked outside the directory |
 | 63042 | Town of Whitestown | Vernon | 2022-01-13 | 2022-04-01 | CORY WILSON | CORI WILSON | same_person | Spelling or spacing of the same name |
 | 65192 | Village of Williams Bay | Walworth | 2022-01-13 | 2022-04-01 | JACKIE PANKAU | JACKIE PANKAU-DANIELS | same_person | A surname added to or dropped from the same name |
@@ -83,6 +81,7 @@ Name differences the rule does not treat as a confirmed clerk change: only the f
 | 52276 | City of Racine | Racine | 2022-07-12 | 2023-01-25 | TARA COOLIDGE | TARA MCMENAMIN | same_person | A Sept. 2022 state decision letter is addressed to the city clerk under the later name, 'formerly' the earlier one (wording seen in a search result, not opened). Checked Jan. 1, 2027 |
 | 68010 | Town of Lisbon | Waukesha | 2022-07-12 | 2023-01-25 | ELISA CAPPOZZO | ELISA CAPPOZZO KATCH | same_person | A surname added to or dropped from the same name |
 | 02026 | Town of White River | Ashland | 2023-04-03 | 2023-07-18 | SHELLEY JOLMA | VALERIE JOLMA | confirmed | Two different first names with the same last name: a different person |
+| 09281 | City of Stanley | Chippewa | 2023-04-03 | 2023-07-18 | NICOLE THIEL | NICOLE PILGRIM | same_person | A June 2023 city notice names the clerk/treasurer under the later surname with an office contact under the earlier one; October 2023 agendas are posted under each name in turn. Checked Jan. 1, 2027 |
 | 61028 | Town of Maplehurst | Taylor | 2023-04-03 | 2023-07-18 | JUDITH LARSON | AMBER LARSON | confirmed | Two different first names with the same last name: a different person |
 | 43265 | City of Oconto | Oconto | 2023-07-18 | 2023-10-11 | BRITTNEY BICKEL | BRITTNEY BURRUEL | same_person | A city notice of April 2026 gives both surnames for the city administrator. Checked Jan. 1, 2027 |
 | 57014 | Town of Franklin | Sauk | 2023-07-18 | 2023-10-11 | CHRISTINE ELLIOT | CHRISTINE ELLIOTT | same_person | Spelling or spacing of the same name |
@@ -114,6 +113,7 @@ Name differences the rule does not treat as a confirmed clerk change: only the f
 | 33131 | Village of Gratiot | Lafayette | 2025-07-15 | 2026-12-09 | CHRIS MCGLYNN | CHRISTINA MCGLYNN | same_person | Short and long form of the same first name, same last name |
 | 37136 | Village of Hatley | Marathon | 2025-07-15 | 2026-12-09 | JOAN MARY WAWRZASZEK | JOAN M FRAAZA | same_person | Same first name and same middle name or initial; last name differs. Not checked outside the directory |
 | 46006 | Town of Fredonia | Ozaukee | 2025-07-15 | 2026-12-09 | CHRIS JENKINS | CHRISTOPHE JENKINS | same_person | Short and long form of the same first name, same last name |
+| 47171 | Village of Pepin | Pepin | 2025-07-15 | 2026-12-09 | JULIE WHEELER | JULIE FAYERWEATHER | same_person | July 13, 2026 minutes list the clerk under the earlier name; Aug. 17 minutes, signed under the later name, record the board congratulating the clerk on her recent nuptials. Checked Jan. 1, 2027 |
 | 50161 | Village of Nelsonville | Portage | 2025-07-15 | 2026-12-09 | DAN BOOTZ | DANIEL BOOTZ | same_person | Short and long form of the same first name, same last name |
 | 51026 | Town of Lake | Price | 2025-07-15 | 2026-12-09 | ANGELA SALES | ANGELA NEECK | same_person | Town minutes of July 9, 2026 are signed with the later name, 'fka' the earlier one. Checked Jan. 1, 2027 |
 | 55026 | Town of Murry | Rusk | 2025-07-15 | 2026-12-09 | TRACEY LARSON | TRACEY LARSEN | same_person | Spelling or spacing of the same name |
