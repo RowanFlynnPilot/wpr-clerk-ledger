@@ -16,11 +16,21 @@ async function getJson(path) {
   return r.json()
 }
 
-function countyFromUrl(counties) {
-  const want = (new URLSearchParams(window.location.search).get('county') || 'Marathon').trim().toLowerCase()
-  const hit = counties.find((c) => c.county.toLowerCase() === want || c.slug === want)
+/* The address carries what is on screen: ?county=polk, ?place=<state code>
+   (which also picks its county) and ?view=all for the statewide list. */
+function fromUrl(index) {
+  const q = new URLSearchParams(window.location.search)
+  const view = q.get('view') === 'all' ? 'state' : 'county'
+  const key = q.get('place')
+  if (key) {
+    const place = index.places.find((p) => p[0] === key)
+    if (!place) throw new Error(`No Wisconsin municipality with the code "${key}".`)
+    return { slug: place[3], focus: key, view }
+  }
+  const want = (q.get('county') || 'Marathon').trim().toLowerCase()
+  const hit = index.counties.find((c) => c.county.toLowerCase() === want || c.slug === want)
   if (!hit) throw new Error(`No Wisconsin county named "${want}".`)
-  return hit.slug
+  return { slug: hit.slug, focus: null, view }
 }
 
 /* One strip per municipality. Each confirmed change is a bar covering the
@@ -182,8 +192,19 @@ export default function App() {
   const [error, setError] = useState(null)
 
   useEffect(() => {
-    getJson('index.json').then((ix) => { setIndex(ix); setSlug(countyFromUrl(ix.counties)) }).catch(setError)
+    getJson('index.json').then((ix) => {
+      const at = fromUrl(ix)
+      setIndex(ix); setSlug(at.slug); setFocus(at.focus); setView(at.view)
+    }).catch(setError)
   }, [])
+  useEffect(() => {
+    if (!slug) return
+    const q = new URLSearchParams()
+    if (view === 'state') q.set('view', 'all')
+    else if (focus) q.set('place', focus)
+    else q.set('county', slug)
+    window.history.replaceState(null, '', `${window.location.pathname}?${q}`)
+  }, [slug, focus, view])
   useEffect(() => {
     if (slug) getJson(`counties/${slug}.json`).then(setCounty).catch(setError)
   }, [slug])
@@ -238,10 +259,11 @@ export default function App() {
           the Internet Archive.</p>
         <p><b>Snapshots.</b> {snaps.length} copies of the directory: {snaps.map(apDate).join('; ')}.</p>
         <p><b>What counts as a change.</b> A clerk change is recorded when the clerk’s first name and last name
-          both differ between one copy of the directory and the next.</p>
+          both differ between one copy of the directory and the next. When only one of them differs, the entry
+          is checked against public records first and counts only if it turned out to be a different person.</p>
         <p><b>What is held back.</b> When only the first name or only the last name differs, the entry may be
-          the same person under a new name or spelling. Those {index.pending_review} entries are excluded from
-          every count here until they are checked.</p>
+          the same person under a new name or spelling. {index.pending_review} such entries have not been
+          settled and are excluded from every count here.</p>
         <p><b>Dates are ranges.</b> The directory is not copied every day. A change is dated to the period
           between two copies, not to a day, and two changes inside one period show as one.</p>
         <p><b>New municipalities.</b> A town that becomes a village gets a new state code, so its record here

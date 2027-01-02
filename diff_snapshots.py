@@ -36,11 +36,22 @@ def first_last(name):
     return words[0], words[-1]
 
 
+# Names the directory's capitals cannot be title-cased into.
+PLACE_SPELLING = {"DEFOREST": "DeForest", "LAND O- LAKES": "Land O'Lakes"}
+
+
 def place_case(text):
-    """MARATHON -> Marathon, FOND DU LAC -> Fond du Lac. Place names only."""
+    """MARATHON -> Marathon, FOND DU LAC -> Fond du Lac, MCMILLAN -> McMillan. Place names only."""
+    if text in PLACE_SPELLING:
+        return PLACE_SPELLING[text]
     words = []
     for i, w in enumerate(text.split()):
-        words.append(w.lower() if i and w in LOWER_WORDS else "-".join(p.capitalize() for p in w.split("-")))
+        if i and w in LOWER_WORDS:
+            words.append(w.lower())
+        elif re.fullmatch(r"MC[A-Z]{2,}", w):
+            words.append("Mc" + w[2:].capitalize())
+        else:
+            words.append("-".join(p.capitalize() for p in w.split("-")))
     return " ".join(words)
 
 

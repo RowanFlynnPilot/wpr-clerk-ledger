@@ -146,6 +146,8 @@ The page posts `{ source: "wpr-clerk-ledger", height }` to its parent.
 - Suffixes and punctuation are dropped before comparing names.
 - Clerk names display in capitals as the directory prints them, rather than guessing capitalisation (McDonald, DeWitt). Place names are title-cased.
 - Municipality names link to the directory page, not to the PDF.
+- Place names are title-cased with "Mc" names capitalised after the prefix (McMillan); DeForest and Land O'Lakes are spelled from a two-entry table in `diff_snapshots.py`. Other run-together names (Lavalle, Lafayette) stay as the directory prints them.
+- The address bar follows the view: `?county=<slug>`, `?place=<HINDI>` (opens its county and highlights the row) or `?view=all`. An unknown county or code shows an error, not a default.
 - The share for a county counts municipalities on the current roster with at least one confirmed change; a village incorporated in 2023 is counted from 2023.
 - The footer leaves out WPR's usual phone line so the no-phone-number grep stays clean.
 - One workflow does both jobs: push builds and deploys; the weekly and manual runs fetch, diff, commit, then build and deploy.
