@@ -114,8 +114,10 @@ function CountyView({ county, index, focus }) {
     <section>
       <h2>{county.county} County</h2>
       <p className="summary">
-        <b>{meta.municipalities}</b> municipalities. <b>{meta.confirmed_changes}</b> clerk changes recorded
-        since {apDate(first)}, in <b>{meta.municipalities_with_change}</b> of them ({pct(meta.share_with_change)}).
+        <b>{meta.municipalities}</b> {meta.municipalities === 1 ? 'municipality' : 'municipalities'}.{' '}
+        <b>{meta.confirmed_changes}</b> clerk {meta.confirmed_changes === 1 ? 'change' : 'changes'} recorded
+        since {apDate(first)}{meta.municipalities === 1 ? '.'
+          : <>, in <b>{meta.municipalities_with_change}</b> of them ({pct(meta.share_with_change)}).</>}
       </p>
       <div className="legend">
         <span><i className="key key-change" /> Clerk change recorded in this period</span>
