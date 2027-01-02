@@ -2,18 +2,16 @@
 
 Name differences the rule does not treat as a confirmed clerk change: only the first name or only the last name differs. They are excluded from every count until someone checks them. Written by diff_snapshots.py.
 
-4 events.
+2 events.
 
 | HINDI | Municipality | County | After | By | Earlier name | Later name |
 |---|---|---|---|---|---|---|
-| 13157 | Village of Mount Horeb | Dane | 2020-10-26 | 2021-07-01 | ALYSSA GROSS | ALYSSA GAFFNEY |
-| 12181 | Village of Soldiers Grove | Crawford | 2021-07-01 | 2022-01-13 | KAITLYNN GANDER | KAITLYNN OTT |
 | 12151 | Village of Mt. Sterling | Crawford | 2023-04-03 | 2023-07-18 | KIMBERLY SPROSTY | KIMBERLY JONES |
 | 25176 | Village of Rewey | Iowa | 2025-07-15 | 2026-12-09 | HANNAH STEVENS | HANNAH EINERSON |
 
 ## Decided
 
-102 events settled in reviews.json. "confirmed" counts as a clerk change; "same_person" does not.
+104 events settled in reviews.json. "confirmed" counts as a clerk change; "same_person" does not.
 
 | HINDI | Municipality | County | After | By | Earlier name | Later name | Decision | Basis |
 |---|---|---|---|---|---|---|---|---|
@@ -28,6 +26,7 @@ Name differences the rule does not treat as a confirmed clerk change: only the f
 | 68032 | Town of Waukesha | Waukesha | 2020-07-10 | 2020-10-26 | KATHY NICKOLAUS | KATHY KARALEWITZ | confirmed | News report of Oct. 14, 2020: the earlier clerk resigned in August and the later one, clerk of another town, was brought in. A third clerk served briefly in between. Checked Jan. 1, 2027 |
 | 68195 | Village of Waukesha | Waukesha | 2020-07-10 | 2020-10-26 | KATHY NICKOLAUS | KATHY KARALEWITZ | confirmed | News report of Oct. 14, 2020: the earlier clerk resigned in August and the later one, clerk of another town, was brought in. A third clerk served briefly in between. Checked Jan. 1, 2027 |
 | 04020 | Town of Eileen | Bayfield | 2020-10-26 | 2021-07-01 | CRYSTAL MATTSON | JOE MATTSON | confirmed | Two different first names with the same last name: a different person |
+| 13157 | Village of Mount Horeb | Dane | 2020-10-26 | 2021-07-01 | ALYSSA GROSS | ALYSSA GAFFNEY | same_person | Accepted by Rowan, Jan. 2, 2027, without a document that gives both names: a March 28, 2024 news report says the clerk, under the later surname, had worked for the village for 13 years and ran its elections through the pandemic years, when the directory listed the earlier surname |
 | 14004 | Town of Beaver Dam | Dodge | 2020-10-26 | 2021-07-01 | KRISTINE KLODOWSKI | ABBY KLODOWSKI | confirmed | Two different first names with the same last name: a different person |
 | 20024 | Town of Lamartine | Fond du Lac | 2020-10-26 | 2021-07-01 | JILL RANDALL | JESSICA RANDALL | confirmed | Two different first names with the same last name: a different person |
 | 22020 | Town of Harrison | Grant | 2020-10-26 | 2021-07-01 | GINA M UDELHOFEN | AMY UDELHOFEN | confirmed | Two different first names with the same last name: a different person |
@@ -38,6 +37,7 @@ Name differences the rule does not treat as a confirmed clerk change: only the f
 | 55106 | Village of Bruce | Rusk | 2020-10-26 | 2021-07-01 | JESSICA HEGEHOLZ | JESSICA HAYES | same_person | Continuity only, accepted by Rowan: the May 3, 2021 minutes name the clerk/treasurer under the earlier surname and the June 7 minutes under the later one, with no appointment or resignation recorded. No document links the names. Decided Jan. 1, 2027 |
 | 70004 | Town of Bloomfield | Waushara | 2020-10-26 | 2021-07-01 | JEAN MARIE SMITH | AMY L SMITH | confirmed | Two different first names with the same last name: a different person |
 | 07191 | Village of Webster | Burnett | 2021-07-01 | 2022-01-13 | DEB DORIOTT-KUHNLY | DEBRA DORIOTT-KUHNLY | same_person | Short and long form of the same first name, same last name |
+| 12181 | Village of Soldiers Grove | Crawford | 2021-07-01 | 2022-01-13 | KAITLYNN GANDER | KAITLYNN OTT | same_person | Accepted by Rowan, Jan. 2, 2027, without a linking document: news reports name the clerk under the earlier surname through June 2021 and the later surname from April 2022 with the same first name, and no report records a new clerk |
 | 13014 | Town of Burke | Dane | 2021-07-01 | 2022-01-13 | PJ MONSON | PJ LENTZ | same_person | Town minutes of Oct. 27, 2021 use both surnames for the administrator/clerk in one document. Checked Jan. 1, 2027 |
 | 22048 | Town of Patch Grove | Grant | 2021-07-01 | 2022-01-13 | KELSEY YAGER | KELSEY STEFFENSMEIER | same_person | In the directory itself, the clerk's mailing address and phone changed when the previous clerk left, so the listing is the clerk's own, and both are identical under the earlier and later surnames. Compared in memory on Jan. 1, 2027; no contact details kept |
 | 39161 | Village of Neshkoro | Marquette | 2021-07-01 | 2022-01-13 | BRITIANY SODA | BRITTANY SODA | same_person | Spelling or spacing of the same name |

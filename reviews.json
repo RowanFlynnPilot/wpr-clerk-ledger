@@ -66,6 +66,12 @@
   "reason": "Two different first names with the same last name: a different person"
  },
  {
+  "key": "13157",
+  "by": "2021-07-01",
+  "decision": "same_person",
+  "reason": "Accepted by Rowan, Jan. 2, 2027, without a document that gives both names: a March 28, 2024 news report says the clerk, under the later surname, had worked for the village for 13 years and ran its elections through the pandemic years, when the directory listed the earlier surname"
+ },
+ {
   "key": "14004",
   "by": "2021-07-01",
   "decision": "confirmed",
@@ -124,6 +130,12 @@
   "by": "2022-01-13",
   "decision": "same_person",
   "reason": "Short and long form of the same first name, same last name"
+ },
+ {
+  "key": "12181",
+  "by": "2022-01-13",
+  "decision": "same_person",
+  "reason": "Accepted by Rowan, Jan. 2, 2027, without a linking document: news reports name the clerk under the earlier surname through June 2021 and the later surname from April 2022 with the same first name, and no report records a new clerk"
  },
  {
   "key": "13014",
