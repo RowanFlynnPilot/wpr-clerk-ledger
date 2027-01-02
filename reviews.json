@@ -162,6 +162,12 @@
   "reason": "An archived copy of the town site's author page, filed under the earlier surname, displays the later name as clerk/treasurer. Checked Jan. 1, 2027"
  },
  {
+  "key": "27151",
+  "by": "2022-04-01",
+  "decision": "same_person",
+  "reason": "Village board minutes of April 6, 2022 call the clerk by the later surname throughout and by the earlier surname once, and are signed under the later surname. Checked Jan. 2, 2027"
+ },
+ {
   "key": "50020",
   "by": "2022-04-01",
   "decision": "same_person",
@@ -274,6 +280,12 @@
   "by": "2023-01-25",
   "decision": "same_person",
   "reason": "The Nov. 15, 2022 council minutes name the city clerk under both surnames: the earlier one in the roll of those present and in the body, the later one on each signature. Checked Jan. 1, 2027"
+ },
+ {
+  "key": "72178",
+  "by": "2023-01-25",
+  "decision": "same_person",
+  "reason": "Village board minutes of October 2022 list the clerk as present under the later surname and are signed under the earlier surname; the July 2022 minutes record the appointment under the earlier surname. Checked Jan. 2, 2027"
  },
  {
   "key": "02026",

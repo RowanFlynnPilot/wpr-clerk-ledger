@@ -2,20 +2,18 @@
 
 Name differences the rule does not treat as a confirmed clerk change: only the first name or only the last name differs. They are excluded from every count until someone checks them. Written by diff_snapshots.py.
 
-6 events.
+4 events.
 
 | HINDI | Municipality | County | After | By | Earlier name | Later name |
 |---|---|---|---|---|---|---|
 | 13157 | Village of Mount Horeb | Dane | 2020-10-26 | 2021-07-01 | ALYSSA GROSS | ALYSSA GAFFNEY |
 | 12181 | Village of Soldiers Grove | Crawford | 2021-07-01 | 2022-01-13 | KAITLYNN GANDER | KAITLYNN OTT |
-| 27151 | Village of Melrose | Jackson | 2022-01-13 | 2022-04-01 | CASIE RENNING | CASIE COTTONE |
-| 72178 | Village of Rudolph | Wood | 2022-07-12 | 2023-01-25 | KRISTINA HAYES | KRISTINA REBARCHEK |
 | 12151 | Village of Mt. Sterling | Crawford | 2023-04-03 | 2023-07-18 | KIMBERLY SPROSTY | KIMBERLY JONES |
 | 25176 | Village of Rewey | Iowa | 2025-07-15 | 2026-12-09 | HANNAH STEVENS | HANNAH EINERSON |
 
 ## Decided
 
-100 events settled in reviews.json. "confirmed" counts as a clerk change; "same_person" does not.
+102 events settled in reviews.json. "confirmed" counts as a clerk change; "same_person" does not.
 
 | HINDI | Municipality | County | After | By | Earlier name | Later name | Decision | Basis |
 |---|---|---|---|---|---|---|---|---|
@@ -46,6 +44,7 @@ Name differences the rule does not treat as a confirmed clerk change: only the f
 | 51272 | City of Phillips | Price | 2021-07-01 | 2022-01-13 | SHELBY PROCHNOW | SHELBY KOSMER | same_person | Continuity only, accepted by Rowan: the Nov. 9, 2021 minutes name the clerk/treasurer under the earlier surname and the Dec. 14 minutes under the later one, with no appointment or resignation recorded. No document links the names. Decided Jan. 1, 2027 |
 | 55006 | Town of Big Falls | Rusk | 2021-07-01 | 2022-01-13 | JAMES JENNERMAN | JIM JENNERMAN | same_person | Short and long form of the same first name, same last name |
 | 64012 | Town of Land O'Lakes | Vilas | 2021-07-01 | 2022-01-13 | LYNN BYBEE | LYNN JOLIN | same_person | An archived copy of the town site's author page, filed under the earlier surname, displays the later name as clerk/treasurer. Checked Jan. 1, 2027 |
+| 27151 | Village of Melrose | Jackson | 2022-01-13 | 2022-04-01 | CASIE RENNING | CASIE COTTONE | same_person | Village board minutes of April 6, 2022 call the clerk by the later surname throughout and by the earlier surname once, and are signed under the later surname. Checked Jan. 2, 2027 |
 | 50020 | Town of Hull | Portage | 2022-01-13 | 2022-04-01 | JUDITH ANN HOLLEY | JUDITH ANN RACHICK | same_person | Same first name and same middle name or initial; last name differs. Not checked outside the directory |
 | 63042 | Town of Whitestown | Vernon | 2022-01-13 | 2022-04-01 | CORY WILSON | CORI WILSON | same_person | Spelling or spacing of the same name |
 | 65192 | Village of Williams Bay | Walworth | 2022-01-13 | 2022-04-01 | JACKIE PANKAU | JACKIE PANKAU-DANIELS | same_person | A surname added to or dropped from the same name |
@@ -65,6 +64,7 @@ Name differences the rule does not treat as a confirmed clerk change: only the f
 | 54012 | Town of Fulton | Rock | 2022-07-12 | 2023-01-25 | TARA HANLEY | TARA REILLY | same_person | Continuity only, accepted by Rowan: the board hired the clerk/treasurer under the earlier surname in February 2022; minutes name her under it through July 12, 2022 and under the later one from Aug. 16, recording other hires in those months but no clerk hire or resignation. No document links the names. Decided Jan. 1, 2027 |
 | 68010 | Town of Lisbon | Waukesha | 2022-07-12 | 2023-01-25 | ELISA CAPPOZZO | ELISA CAPPOZZO KATCH | same_person | A surname added to or dropped from the same name |
 | 69261 | City of New London | Waupaca | 2022-07-12 | 2023-01-25 | NICOLE LEMKE | NICOLE RYERSON | same_person | The Nov. 15, 2022 council minutes name the city clerk under both surnames: the earlier one in the roll of those present and in the body, the later one on each signature. Checked Jan. 1, 2027 |
+| 72178 | Village of Rudolph | Wood | 2022-07-12 | 2023-01-25 | KRISTINA HAYES | KRISTINA REBARCHEK | same_person | Village board minutes of October 2022 list the clerk as present under the later surname and are signed under the earlier surname; the July 2022 minutes record the appointment under the earlier surname. Checked Jan. 2, 2027 |
 | 02026 | Town of White River | Ashland | 2023-04-03 | 2023-07-18 | SHELLEY JOLMA | VALERIE JOLMA | confirmed | Two different first names with the same last name: a different person |
 | 09281 | City of Stanley | Chippewa | 2023-04-03 | 2023-07-18 | NICOLE THIEL | NICOLE PILGRIM | same_person | A June 2023 city notice names the clerk/treasurer under the later surname with an office contact under the earlier one; October 2023 agendas are posted under each name in turn. Checked Jan. 1, 2027 |
 | 61028 | Town of Maplehurst | Taylor | 2023-04-03 | 2023-07-18 | JUDITH LARSON | AMBER LARSON | confirmed | Two different first names with the same last name: a different person |
