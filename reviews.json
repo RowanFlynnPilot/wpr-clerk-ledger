@@ -1,5 +1,11 @@
 [
  {
+  "key": "44040",
+  "by": "2020-05-11",
+  "decision": "same_person",
+  "reason": "Accepted by Rowan, Jan. 1, 2027, without a linking document: same first name, and every contact line in the directory is identical under the earlier and later surnames. No other clerk appears in the files for this municipality, so the lines could be an office listing. Compared in memory; no contact details kept"
+ },
+ {
   "key": "56261",
   "by": "2020-05-11",
   "decision": "same_person",
@@ -184,6 +190,12 @@
   "by": "2022-04-01",
   "decision": "same_person",
   "reason": "Village agendas of Sept. 16 and Dec. 14, 2020 are signed by the village clerk with the same first name and middle initial, under the earlier surname and then the later one; no clerk appointment is on the agendas between. The directory kept the earlier surname until early 2022. Checked Jan. 1, 2027"
+ },
+ {
+  "key": "45012",
+  "by": "2022-07-12",
+  "decision": "same_person",
+  "reason": "Accepted by Rowan, Jan. 1, 2027, without a linking document: same first name, and every contact line in the directory is identical under the earlier and later surnames. No other clerk appears in the files for this municipality, so the lines could be an office listing. Compared in memory; no contact details kept"
  },
  {
   "key": "50026",
@@ -516,6 +528,12 @@
   "reason": "In the directory itself, the clerk's mailing address and phone changed when the previous clerk left, so the listing is the clerk's own, and both are identical under the earlier and later surnames. Compared in memory on Jan. 1, 2027; no contact details kept"
  },
  {
+  "key": "37060",
+  "by": "2026-12-09",
+  "decision": "same_person",
+  "reason": "Accepted by Rowan, Jan. 1, 2027, without a linking document: same first name, and every contact line in the directory is identical under the earlier and later surnames. No other clerk appears in the files for this municipality, so the lines could be an office listing. Compared in memory; no contact details kept"
+ },
+ {
   "key": "37136",
   "by": "2026-12-09",
   "decision": "same_person",
@@ -538,6 +556,12 @@
   "by": "2026-12-09",
   "decision": "same_person",
   "reason": "Labor committee minutes of Aug. 25, 2025 name the clerk-treasurer under the later surname in a wage motion and are signed under the earlier one; board minutes switch between May and June 2025 with no appointment recorded. Checked Jan. 1, 2027"
+ },
+ {
+  "key": "49151",
+  "by": "2026-12-09",
+  "decision": "same_person",
+  "reason": "Accepted by Rowan, Jan. 1, 2027, without a linking document: same first name, and every contact line in the directory is identical under the earlier and later surnames. No other clerk appears in the files for this municipality, so the lines could be an office listing. Compared in memory; no contact details kept"
  },
  {
   "key": "50161",

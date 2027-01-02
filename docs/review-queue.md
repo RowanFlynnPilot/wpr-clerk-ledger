@@ -2,27 +2,24 @@
 
 Name differences the rule does not treat as a confirmed clerk change: only the first name or only the last name differs. They are excluded from every count until someone checks them. Written by diff_snapshots.py.
 
-10 events.
+6 events.
 
 | HINDI | Municipality | County | After | By | Earlier name | Later name |
 |---|---|---|---|---|---|---|
-| 44040 | Town of Woodruff | Oneida | 2020-02-14 | 2020-05-11 | JULIE WROBLEWSKI | JULIE HUOTARI |
 | 13157 | Village of Mount Horeb | Dane | 2020-10-26 | 2021-07-01 | ALYSSA GROSS | ALYSSA GAFFNEY |
 | 12181 | Village of Soldiers Grove | Crawford | 2021-07-01 | 2022-01-13 | KAITLYNN GANDER | KAITLYNN OTT |
 | 27151 | Village of Melrose | Jackson | 2022-01-13 | 2022-04-01 | CASIE RENNING | CASIE COTTONE |
-| 45012 | Town of Dale | Outagamie | 2022-04-01 | 2022-07-12 | JENNY DEZEEUW | JENNY HUNT |
 | 72178 | Village of Rudolph | Wood | 2022-07-12 | 2023-01-25 | KRISTINA HAYES | KRISTINA REBARCHEK |
 | 12151 | Village of Mt. Sterling | Crawford | 2023-04-03 | 2023-07-18 | KIMBERLY SPROSTY | KIMBERLY JONES |
 | 25176 | Village of Rewey | Iowa | 2025-07-15 | 2026-12-09 | HANNAH STEVENS | HANNAH EINERSON |
-| 37060 | Town of Norrie | Marathon | 2025-07-15 | 2026-12-09 | CARLA KING | CARLA GEORGI |
-| 49151 | Village of Milltown | Polk | 2025-07-15 | 2026-12-09 | AMY ALBRECHT | AMY FOELLER |
 
 ## Decided
 
-96 events settled in reviews.json. "confirmed" counts as a clerk change; "same_person" does not.
+100 events settled in reviews.json. "confirmed" counts as a clerk change; "same_person" does not.
 
 | HINDI | Municipality | County | After | By | Earlier name | Later name | Decision | Basis |
 |---|---|---|---|---|---|---|---|---|
+| 44040 | Town of Woodruff | Oneida | 2020-02-14 | 2020-05-11 | JULIE WROBLEWSKI | JULIE HUOTARI | same_person | Accepted by Rowan, Jan. 1, 2027, without a linking document: same first name, and every contact line in the directory is identical under the earlier and later surnames. No other clerk appears in the files for this municipality, so the lines could be an office listing. Compared in memory; no contact details kept |
 | 56261 | City of New Richmond | St. Croix | 2020-02-14 | 2020-05-11 | MICHELLE SCANIAN | MICHELLE SCANLAN | same_person | Spelling or spacing of the same name |
 | 68107 | Village of Butler | Waukesha | 2020-02-14 | 2020-05-11 | KAYLA CHADWICK | KAYLA THORPE | same_person | Village board packet of Feb. 2023 carries both surnames for the administrator/clerk. Checked Jan. 1, 2027 |
 | 36034 | Town of Two Creeks | Manitowoc | 2020-05-11 | 2020-07-10 | JASMINE FITZGERALD | JASMINE SCHWERMA | same_person | Accepted by Rowan on a search result only, not an opened document: a 2025 post on the town site was bylined with the same first name and the earlier surname while the town's 2023-2025 minutes are signed under the later one. The post is no longer on the site. Decided Jan. 1, 2027 |
@@ -54,6 +51,7 @@ Name differences the rule does not treat as a confirmed clerk change: only the f
 | 65192 | Village of Williams Bay | Walworth | 2022-01-13 | 2022-04-01 | JACKIE PANKAU | JACKIE PANKAU-DANIELS | same_person | A surname added to or dropped from the same name |
 | 67014 | Town of Jackson | Washington | 2022-01-13 | 2022-04-01 | ROBERT M. EICHNER | BOB M EICHNER | same_person | Short and long form of the same first name, same last name |
 | 68146 | Village of Lac La Belle | Waukesha | 2022-01-13 | 2022-04-01 | LORI BOYER | LORI SCHIEK | same_person | Village agendas of Sept. 16 and Dec. 14, 2020 are signed by the village clerk with the same first name and middle initial, under the earlier surname and then the later one; no clerk appointment is on the agendas between. The directory kept the earlier surname until early 2022. Checked Jan. 1, 2027 |
+| 45012 | Town of Dale | Outagamie | 2022-04-01 | 2022-07-12 | JENNY DEZEEUW | JENNY HUNT | same_person | Accepted by Rowan, Jan. 1, 2027, without a linking document: same first name, and every contact line in the directory is identical under the earlier and later surnames. No other clerk appears in the files for this municipality, so the lines could be an office listing. Compared in memory; no contact details kept |
 | 50026 | Town of New Hope | Portage | 2022-04-01 | 2022-07-12 | GEORGER GUYANT | GEORGE GUYANT | same_person | Spelling or spacing of the same name |
 | 54034 | Town of Rock | Rock | 2022-04-01 | 2022-07-12 | DEBORAH BENNETT | KRISTINA BENNETT | confirmed | Two different first names with the same last name: a different person |
 | 54038 | Town of Turtle | Rock | 2022-04-01 | 2022-07-12 | DEBORAH BENNETT | KRISTINA BENNETT | confirmed | Two different first names with the same last name: a different person |
@@ -109,10 +107,12 @@ Name differences the rule does not treat as a confirmed clerk change: only the f
 | 29111 | Village of Camp Douglas | Juneau | 2025-07-15 | 2026-12-09 | SARAH STARK | SARAH TURNER | same_person | Village minutes of Sept. and Oct. 2025 use both surnames for the clerk in one document. Checked Jan. 1, 2027 |
 | 33131 | Village of Gratiot | Lafayette | 2025-07-15 | 2026-12-09 | CHRIS MCGLYNN | CHRISTINA MCGLYNN | same_person | Short and long form of the same first name, same last name |
 | 34018 | Town of Parrish | Langlade | 2025-07-15 | 2026-12-09 | HANNAH SAMSA | HANNAH WILLIAMS | same_person | In the directory itself, the clerk's mailing address and phone changed when the previous clerk left, so the listing is the clerk's own, and both are identical under the earlier and later surnames. Compared in memory on Jan. 1, 2027; no contact details kept |
+| 37060 | Town of Norrie | Marathon | 2025-07-15 | 2026-12-09 | CARLA KING | CARLA GEORGI | same_person | Accepted by Rowan, Jan. 1, 2027, without a linking document: same first name, and every contact line in the directory is identical under the earlier and later surnames. No other clerk appears in the files for this municipality, so the lines could be an office listing. Compared in memory; no contact details kept |
 | 37136 | Village of Hatley | Marathon | 2025-07-15 | 2026-12-09 | JOAN MARY WAWRZASZEK | JOAN M FRAAZA | same_person | Same first name and same middle name or initial; last name differs. Not checked outside the directory |
 | 46006 | Town of Fredonia | Ozaukee | 2025-07-15 | 2026-12-09 | CHRIS JENKINS | CHRISTOPHE JENKINS | same_person | Short and long form of the same first name, same last name |
 | 47171 | Village of Pepin | Pepin | 2025-07-15 | 2026-12-09 | JULIE WHEELER | JULIE FAYERWEATHER | same_person | July 13, 2026 minutes list the clerk under the earlier name; Aug. 17 minutes, signed under the later name, record the board congratulating the clerk on her recent nuptials. Checked Jan. 1, 2027 |
 | 49106 | Village of Balsam Lake | Polk | 2025-07-15 | 2026-12-09 | AMY VANDEBRAKE | AMY WILSON | same_person | Labor committee minutes of Aug. 25, 2025 name the clerk-treasurer under the later surname in a wage motion and are signed under the earlier one; board minutes switch between May and June 2025 with no appointment recorded. Checked Jan. 1, 2027 |
+| 49151 | Village of Milltown | Polk | 2025-07-15 | 2026-12-09 | AMY ALBRECHT | AMY FOELLER | same_person | Accepted by Rowan, Jan. 1, 2027, without a linking document: same first name, and every contact line in the directory is identical under the earlier and later surnames. No other clerk appears in the files for this municipality, so the lines could be an office listing. Compared in memory; no contact details kept |
 | 50161 | Village of Nelsonville | Portage | 2025-07-15 | 2026-12-09 | DAN BOOTZ | DANIEL BOOTZ | same_person | Short and long form of the same first name, same last name |
 | 51026 | Town of Lake | Price | 2025-07-15 | 2026-12-09 | ANGELA SALES | ANGELA NEECK | same_person | Town minutes of July 9, 2026 are signed with the later name, 'fka' the earlier one. Checked Jan. 1, 2027 |
 | 54018 | Town of Johnstown | Rock | 2025-07-15 | 2026-12-09 | MARY J MAWHINNEY | KAT MAWHINNEY | confirmed | Two different first names under one last name, and every contact line in the directory, including the municipal address, changed with the name. Compared in memory; no contact details kept. No document shows two people. Accepted by Rowan, Jan. 1, 2027 |
